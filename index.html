@@ -418,6 +418,32 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 </style>
 <main id="main">
 <!-- ============ TOGETHER : collab request, showcase slot, films (added 2026-11-10) ============ -->
+<style id="dk-css">
+.dk{background:radial-gradient(780px 440px at var(--gx,100%) 0,var(--g,rgba(139,61,255,.22)),transparent 66%),radial-gradient(620px 380px at var(--gx2,0%) 100%,var(--g2,rgba(0,217,245,.10)),transparent 66%),#0b0918!important;color:#dcd8f5;border-top:1px solid rgba(255,255,255,.07)}
+#build.dk,#who.dk,#pack.dk{--gx:0%;--gx2:100%;--g:rgba(255,45,120,.20);--g2:rgba(43,92,255,.16)}
+#worth.dk,#booth.dk{--g:rgba(255,122,0,.17);--g2:rgba(139,61,255,.16)}
+#grow.dk{--g:rgba(0,196,137,.22)}
+:where(.dk h2,.dk h3,.dk h4){color:#fff}
+:where(.dk p,.dk li,.dk label,.dk small){color:#c3bfe2}
+.dk .lede{color:#cdc9ea}
+.dk .eyebrow{color:#7fe9ff!important}
+.dk .hand{color:#ffb35c}
+.dk .btn-o{color:#fff;border-color:rgba(255,255,255,.55)}
+.dk .btn-o:hover{background:#fff;color:var(--ink)}
+.dk h2 em,.dk h2 i{font-family:var(--fh);font-weight:400}
+.dk .neonc{color:#fff}
+#orb.dk p,#who.dk p,#selling.dk p,#booth.dk .narrow p{color:#c3bfe2}
+.dk :is(.rcard,.card,.qe,.vpanel,.pk,.z-tool,.z-form,.z-cap,.z-quote,#answer,.z-cta,.bsc){color:var(--tx)}
+:where(.dk) :where(.rcard,.card,.qe,.vpanel,.pk,.z-tool,.z-form,.z-cap,.z-quote,#answer,.z-cta,.bsc) :is(h2,h3,h4,label){color:var(--tx)}
+:where(.dk) :where(.rcard,.card,.qe,.vpanel,.pk,.z-tool,.z-form,.z-cap,.z-quote,#answer,.z-cta,.bsc) :is(p,li,small){color:var(--tm)}
+.dk .pil,.dk .sellc{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:#fff}
+.dk .slab{color:#a9a4d6}.dk .slab b{color:#c9a6ff}
+.dk p.hand,.dk .z-tie,.dk .sellbig{color:#ffb35c!important}
+.dk .fq{border-color:rgba(255,255,255,.14)}.dk .fq button{color:#fff}.dk .fq p{color:#c3bfe2}
+.dk p>a:not(.btn){color:#8fb4ff}
+#selling.dk .narrow p,#who.dk .lede,#booth.dk .narrow p{color:#cdc9ea!important}
+.dk .btn-d{border-color:rgba(255,255,255,.4)}
+</style>
 <style id="hx-css">
 #hero.hx{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 90% -5%,rgba(255,45,120,.36),transparent 62%),radial-gradient(820px 520px at -5% 105%,rgba(43,92,255,.34),transparent 60%),radial-gradient(500px 320px at 55% 60%,rgba(139,61,255,.18),transparent 70%),#07060f;color:#fff;padding:clamp(48px,6.5vw,104px) 0 0}
 #hero.hx::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%);pointer-events:none}
@@ -647,7 +673,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 </section>
 
 <!-- ============ THE ORB ============ -->
-<section id="orb">
+<section class="dk" id="orb">
 <div class="wrap orbwrap">
   <div class="orbstage"><canvas id="orbCv" aria-label="An interactive 3D orb you can spin" role="img"></canvas></div>
   <div>
@@ -702,7 +728,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 </section>
 
 <!-- ============ SCENE 3 : THE WORKSHOP ============ -->
-<section id="build" class="sec">
+<section id="build" class="dk sec">
 <div class="wrap">
   <div class="narrow" style="text-align:center">
     <p class="eyebrow">A pass through what&rsquo;s possible</p>
@@ -822,7 +848,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 </section>
 
 <!-- ============ SCENE 5 : THE MATH ============ -->
-<section id="worth" class="sec">
+<section id="worth" class="dk sec">
 <div class="wrap">
   <div class="narrow" style="text-align:center">
     <p class="eyebrow" style="color:var(--orange)">Before we talk price</p>
@@ -853,7 +879,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 </section>
 
 <!-- ============ SCENE 6 : WHO I AM ============ -->
-<section id="who" class="sec">
+<section id="who" class="dk sec">
 <div class="wrap who-in">
   <div class="who-photo rise"><img src="/images/zach-wennstedt-2.webp" alt="Zach Wennstedt" width="900" height="1200" loading="lazy"></div>
   <div>
@@ -874,7 +900,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 
 
 <!-- ============ SALES TRAINING ============ -->
-<section id="selling" class="sec">
+<section id="selling" class="dk sec">
 <div class="wrap">
   <div class="narrow" style="text-align:center">
     <p class="eyebrow" style="color:#c2410c">The part everything else grew out of</p>
@@ -971,7 +997,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 
 
 <!-- ============ THE SELFIE BOOTH ============ -->
-<section id="booth" class="sec">
+<section id="booth" class="dk sec">
 <div class="wrap">
   <div class="narrow" style="text-align:center">
     <p class="eyebrow" style="color:#7326d6">Completely unnecessary. Absolutely staying.</p>
@@ -1020,7 +1046,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 </div>
 </section>
 <!-- ============ SCENE 8 : THE CLOSE ============ -->
-<section id="pack" class="sec">
+<section id="pack" class="dk sec">
 <div class="wrap narrow">
   <div style="text-align:center">
     <p class="eyebrow">Ninety seconds, four questions</p>
@@ -1069,7 +1095,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 </section>
 
 <!-- ============ FAQ ============ -->
-<section class="sec" style="background:linear-gradient(180deg,#fff,#f7f9ff)">
+<section class="dk sec">
 <div class="wrap narrow">
   <div id="answer"><p><b>Short answer:</b> I am a fractional CMO and conversion optimization expert in Denver, Colorado. I hand-build websites, AI chatbots, AI agents and search visibility systems for companies in all 50 states and internationally, and I have been doing it since 2012. Call <a href="tel:+18004818638">1-800-481-8638</a>.</p></div>
   <p class="eyebrow" style="text-align:center">Straight answers</p>
@@ -1103,7 +1129,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 </div>
 </section>
 
-<section class="sec" id="grow" style="background:linear-gradient(180deg,#fff,#d6fff0)"><div class="wrap">
+<section class="dk sec" id="grow" style="background:linear-gradient(180deg,#fff,#d6fff0)"><div class="wrap">
   <p class="eyebrow">Picture it, then price it</p>
   <h2>What does your business look like when it's <span style="color:var(--mag)">found?</span></h2>
   <div class="z-two" style="align-items:start">
@@ -1621,7 +1647,7 @@ stage('holoCv',function(x,w,h,t){
 <script>(function(){var $=function(i){return document.getElementById(i);};if(!$('hw-val'))return;function f(n){return '$'+Math.round(n).toLocaleString('en-US');}var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,t0=Date.now();
 function paint(){var v=+$('hw-val').value||0,n=+$('hw-n').value||0,m=+$('hw-m').value||0;var per=v*n,gone=per*m+(RM?0:per*((Date.now()-t0)/1000)/(30*24*3600));$('hw-count').textContent=f(gone);$('hw-note').textContent='About '+f(per)+' a month at your numbers — '+f(per*12)+' a year.';}
 ['hw-val','hw-n','hw-m'].forEach(function(i){$(i).addEventListener('input',paint);});paint();if(!RM)setInterval(paint,1000);})();</script>
-<script src="/js/ztw.js" defer></script>
+<script src="/js/ztw.js?v=2" defer></script>
 <script src="/js/zach.js" defer></script>
 <script src="/js/booth.js" defer></script>
 </body>
