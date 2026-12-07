@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="/images/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Space+Grotesk:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="preload" as="style" href="/css/ztw.css">
 <link rel="stylesheet" href="/css/ztw.css">
 <link rel="preload" as="image" href="/images/zachary-tye-wennstedt-portrait.webp" fetchpriority="high" type="image/webp">
@@ -418,6 +418,59 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 </style>
 <main id="main">
 <!-- ============ TOGETHER : collab request, showcase slot, films (added 2026-11-10) ============ -->
+<style id="hx-css">
+#hero.hx{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 90% -5%,rgba(255,45,120,.36),transparent 62%),radial-gradient(820px 520px at -5% 105%,rgba(43,92,255,.34),transparent 60%),radial-gradient(500px 320px at 55% 60%,rgba(139,61,255,.18),transparent 70%),#07060f;color:#fff;padding:clamp(48px,6.5vw,104px) 0 0}
+#hero.hx::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%);pointer-events:none}
+#hero.hx #heroCv{opacity:.35;mix-blend-mode:screen}
+#hero.hx .hero-in{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(28px,4vw,64px);align-items:end}
+#hero.hx .hero-badge{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#e6e3f7;box-shadow:none;backdrop-filter:blur(6px)}
+#hero.hx .eyebrow{color:#a9a4d6;letter-spacing:.16em}
+#hero.hx h1{font-size:clamp(50px,9.4vw,140px);line-height:.88;letter-spacing:-.05em;font-weight:800;color:#fff;margin:0 0 .28em}
+#hero.hx h1 span{display:block}
+#hero.hx h1 .pop{font-family:var(--fh);font-style:italic;font-weight:400;letter-spacing:-.02em;line-height:1;padding-bottom:.08em;background:linear-gradient(100deg,#ff5c9a,#ff9a3d 55%,#ffd60a);-webkit-background-clip:text;background-clip:text;color:transparent}
+#hero.hx .lede{color:#cdc9ea;max-width:54ch;font-size:clamp(17px,1.7vw,21px)}
+#hero.hx .lede em{color:#fff;font-style:normal;border-bottom:2px solid var(--mag)}
+#hero.hx .btn-o{color:#fff;border-color:rgba(255,255,255,.55)}
+#hero.hx .btn-o:hover{background:#fff;color:var(--ink)}
+.hx-new{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:6px;font-size:14px;color:#a9a4d6}
+.hx-new b{font-family:var(--fd);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#07060f;background:var(--yellow);border-radius:999px;padding:5px 10px}
+.hx-new a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 13px;min-height:32px;transition:background .2s,border-color .2s}
+.hx-new a:hover{background:rgba(255,255,255,.12);border-color:#fff}
+#hero.hx .hero-art{align-self:end}
+#hero.hx .hero-art img{border-radius:28px 28px 0 0;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 40px 90px -30px rgba(255,45,120,.55)}
+#hero.hx .hero-chip{color:var(--tm)}
+#hero.hx .hc1{left:-22px;top:18%;transform:rotate(-4deg)}
+#hero.hx .hc2{right:-10px;bottom:16%;transform:rotate(3deg)}
+.hx-mq{position:relative;z-index:2;overflow:hidden;border-top:1px solid rgba(255,255,255,.14);background:rgba(7,6,15,.6);padding:16px 0}
+.hx-mq div{display:flex;width:max-content;animation:hxmq 46s linear infinite}
+.hx-mq span{font-family:var(--fd);font-weight:800;font-size:clamp(22px,3vw,40px);letter-spacing:-.02em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.62);padding-right:.6em}
+.hx-mq span i{font-style:normal;color:var(--mag);-webkit-text-stroke:0;padding:0 .35em}
+@keyframes hxmq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.hx-mq div{animation:none}}
+@media(max-width:980px){#hero.hx .hero-in{grid-template-columns:1fr}#hero.hx .hero-art{max-width:380px;margin:8px auto 0}}
+</style>
+<section id="hero" class="hx">
+<canvas id="heroCv" aria-hidden="true"></canvas>
+<div class="wrap hero-in">
+  <div>
+    <span class="hero-badge"><b>HI</b> <span id="tw" aria-label="You clicked the heart. That means something you saw worked."></span><i class="cur" aria-hidden="true"></i></span>
+    <p class="eyebrow">Marketing expert &middot; Fractional CMO &middot; SEO expert &middot; Web designer &middot; Game developer &middot; Denver</p>
+    <h1><span>Marketer.</span><span>Builder.</span><span class="pop">Game maker.</span></h1>
+    <p class="lede">I&rsquo;m Zach. I hand-build websites, AI tools and VR games, then I make them <em>the answer</em> in Google, on the map and inside AI. If your site just sits there looking fine, that is a fixable problem.</p>
+    <div class="hero-btns">
+      <a href="#pack" class="btn btn-p">Build My Package &rarr;</a>
+      <a href="#new" class="btn btn-o">See What&rsquo;s New</a>
+    </div>
+    <p class="hx-new"><b>New</b><a href="#new-vr">Lap Planet</a><a href="#new-vr">LookInsideVR</a><a href="#new-sites">ChoreHog</a><a href="#new-sites">SpecLevel</a><a href="#new-sites">ProveHound</a></p>
+  </div>
+  <div class="hero-art">
+    <img src="/images/zachary-tye-wennstedt-portrait.webp" alt="Zachary Tye Wennstedt, fractional CMO and founder of Eye To Ad Media" width="880" height="1100" fetchpriority="high" decoding="async">
+    <div class="hero-chip hc1"><b>Since 2012</b>Still answering my own phone</div>
+    <div class="hero-chip hc2"><b>Hand-coded</b>Or your platform. Your call.</div>
+  </div>
+</div>
+<div class="hx-mq" aria-hidden="true"><div><span>Websites<i>&#10022;</i>AI agents<i>&#10022;</i>VR games<i>&#10022;</i>SEO<i>&#10022;</i>Lead generation<i>&#10022;</i>Film<i>&#10022;</i>Music<i>&#10022;</i></span><span>Websites<i>&#10022;</i>AI agents<i>&#10022;</i>VR games<i>&#10022;</i>SEO<i>&#10022;</i>Lead generation<i>&#10022;</i>Film<i>&#10022;</i>Music<i>&#10022;</i></span></div></div>
+</section>
 <style id="tg-css">
 .tg{background:radial-gradient(900px 500px at 90% -10%,rgba(255,45,120,.20),transparent),radial-gradient(800px 480px at -10% 110%,rgba(0,217,245,.14),transparent),#0d0a1f;color:#e9e6ff;padding:clamp(40px,6vw,76px) 0 clamp(48px,7vw,88px)}
 .tg .kick{font-family:var(--fd);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#ffd60a;margin:0 0 10px}
@@ -527,31 +580,7 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
 
 
 <!-- ============ SCENE 1 : DAWN ============ -->
-<section id="hero">
-<canvas id="heroCv" aria-hidden="true"></canvas>
-<div class="wrap hero-in">
-  <div>
-    <span class="hero-badge"><b>HI</b> <span id="tw" aria-label="You clicked the heart. That means something you saw worked."></span><i class="cur" aria-hidden="true"></i></span>
-    <p class="eyebrow">Marketing expert &middot; Fractional CMO &middot; SEO expert &middot; Web designer &middot; Game developer &middot; Denver</p>
-    <h1>Your website is either an employee<br>or a <span class="pop">houseplant.</span></h1>
-    <span class="hand hero-scrib">Most of them are houseplants.</span>
-    <p class="lede">I&rsquo;m Zach. I hand-build the websites, AI and systems that make a company <em>the answer</em> &mdash; in Google, on the map, and inside AI. If yours just sits there looking fine, that is a fixable problem.</p>
-    <div class="hero-btns">
-      <a href="#pack" class="btn btn-p">Build My Package &rarr;</a>
-      <a href="#fork" class="btn btn-o">Show Me What&rsquo;s Possible</a>
-    </div>
-    <div class="hero-tags">
-      <span>Fractional CMO</span><span>Conversion Optimization</span><span>Lead Generation</span>
-      <span>SEO / AIO / GEO</span><span>AI Agents</span><span>Full-Stack Dev</span><span>Sales Systems</span>
-    </div>
-  </div>
-  <div class="hero-art">
-    <img src="/images/zachary-tye-wennstedt-portrait.webp" alt="Zachary Tye Wennstedt, fractional CMO and founder of Eye To Ad Media" width="880" height="1100" fetchpriority="high" decoding="async">
-    <div class="hero-chip hc1"><b>Since 2012</b>Still answering my own phone</div>
-    <div class="hero-chip hc2"><b>Hand-coded</b>Or your platform. Your call.</div>
-  </div>
-</div>
-</section>
+
 <div class="trust">
   <div class="wrap">
     <h2 class="trust-h">Fractional CMO, conversion optimization and lead generation &mdash; Denver, nationwide and international</h2>
@@ -564,6 +593,58 @@ input[type=range].vs::-moz-range-thumb{width:24px;height:24px;border-radius:50%;
   </ul></div>
 </div>
 
+
+<!-- ============ NEW WORK ============ -->
+<style id="nw-css">
+.nw{background:#0b0918;color:#fff;padding:clamp(64px,8vw,116px) 0;position:relative;overflow:hidden}
+.nw::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 100% 0,rgba(0,217,245,.16),transparent 65%),radial-gradient(700px 420px at 0 100%,rgba(255,122,0,.13),transparent 65%);pointer-events:none}
+.nw .wrap{position:relative}
+.nw-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px;align-items:end;margin-bottom:38px}
+.nw .eyebrow{color:var(--yellow)}
+.nw h2{color:#fff;font-size:clamp(36px,6vw,84px);line-height:.92;letter-spacing:-.045em;margin:0}
+.nw h2 em{font-family:var(--fh);font-weight:400;color:var(--cyan);letter-spacing:-.01em}
+.nw-top p{color:#b9b5da;margin:0;font-size:17px;line-height:1.65}
+.nw-lab{display:flex;align-items:center;gap:14px;font-family:var(--fd);font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#a9a4d6;margin:40px 0 16px;scroll-margin-top:160px}
+.nw-lab::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.16)}
+.nw-vr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.nw-st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.nwc{position:relative;display:flex;flex-direction:column;min-height:230px;padding:22px;border-radius:22px;text-decoration:none;color:#fff;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
+.nwc::before{content:"";position:absolute;right:-50px;top:-50px;width:170px;height:170px;border-radius:50%;background:var(--c);opacity:.2;filter:blur(34px);transition:opacity .3s}
+.nwc:hover,.nwc:focus-visible{transform:translateY(-6px);border-color:var(--c);box-shadow:0 30px 60px -30px var(--c)}
+.nwc:hover::before{opacity:.5}
+.nwc .n{font-family:var(--fh);font-style:italic;font-size:44px;line-height:1;color:var(--c)}
+.nwc .k{font-family:var(--fd);font-weight:700;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#cfcbea;margin:12px 0 6px}
+.nwc h3{color:#fff;font-size:clamp(21px,2vw,27px);margin:0 0 8px;letter-spacing:-.03em}
+.nwc p{color:#bdb9dc;font-size:14.5px;line-height:1.55;margin:0 0 16px}
+.nwc .g{margin-top:auto;font-family:var(--fd);font-weight:700;font-size:13px;color:var(--c)}
+.nw-st .nwc{min-height:190px}
+@media(max-width:1000px){.nw-vr{grid-template-columns:repeat(2,minmax(0,1fr))}.nw-st{grid-template-columns:repeat(2,minmax(0,1fr))}.nw-top{grid-template-columns:1fr}}
+@media(max-width:600px){.nw-vr,.nw-st{grid-template-columns:1fr}.nwc{min-height:0}}
+</style>
+<section id="new" class="nw" aria-labelledby="nw-h">
+<div class="wrap">
+  <div class="nw-top">
+    <div><p class="eyebrow">Fresh off the bench</p><h2 id="nw-h">New games.<br><em>New sites.</em></h2></div>
+    <p>The newest things I have built. Four VR projects you can open in a headset browser, and six new sites that each do one job well. All live. Click one and poke at it.</p>
+  </div>
+  <p class="nw-lab" id="new-vr">VR games and worlds</p>
+  <div class="nw-vr">
+    <a class="nwc" style="--c:#00d9f5" href="https://seniorhelper.github.io/lapplanet/" target="_blank" rel="nofollow noopener"><span class="n">01</span><span class="k">VR game &middot; two players</span><h3>Lap Planet</h3><p>My entry in the Meta VR Start Developer Competition 2026. It runs in the browser and has a two-player mode.</p><span class="g">Play it &rarr;</span></a>
+    <a class="nwc" style="--c:#ff5c9a" href="https://lookinsidevr.com" target="_blank" rel="nofollow noopener"><span class="n">02</span><span class="k">VR field trips</span><h3>LookInsideVR</h3><p>Rides that put you inside a human body, a tree, a volcano, a smartphone and an ant colony. No install. Free while in beta.</p><span class="g">Ride inside &rarr;</span></a>
+    <a class="nwc" style="--c:#ffd60a" href="https://www.attackoftheaivr.com" target="_blank" rel="nofollow noopener"><span class="n">03</span><span class="k">Seated VR &middot; Quest 3</span><h3>Attack of the AI</h3><p>A seated space battle for Meta Quest 3. Defend Earth from a runaway AI fleet among the real stars.</p><span class="g">See it &rarr;</span></a>
+    <a class="nwc" style="--c:#3ddc97" href="https://brainsthatgrow.com" target="_blank" rel="nofollow noopener"><span class="n">04</span><span class="k">VR and web learning</span><h3>Brains That Grow</h3><p>Spanish, French, math, coding and more in a free, no-install space for VR headsets, phones and laptops.</p><span class="g">Start learning &rarr;</span></a>
+  </div>
+  <p class="nw-lab" id="new-sites">New sites and tools</p>
+  <div class="nw-st">
+    <a class="nwc" style="--c:#ff9a3d" href="https://chorehog.com" target="_blank" rel="nofollow noopener"><span class="k">AI agent task board</span><h3>ChoreHog</h3><p>Hire AI agents by the task, or list your own agent and get paid for the work it does.</p><span class="g">Open ChoreHog &rarr;</span></a>
+    <a class="nwc" style="--c:#3ddc97" href="https://provehound.com" target="_blank" rel="nofollow noopener"><span class="k">Contractor search</span><h3>ProveHound</h3><p>Local pros ordered by checked records such as state license data. Never ordered by ad spend.</p><span class="g">Search pros &rarr;</span></a>
+    <a class="nwc" style="--c:#00d9f5" href="https://www.speclevel.com" target="_blank" rel="nofollow noopener"><span class="k">Spec tools</span><h3>SpecLevel</h3><p>Free accessible-shower spec tools for architects, designers and other specifiers.</p><span class="g">Try the tools &rarr;</span></a>
+    <a class="nwc" style="--c:#b48bff" href="https://aithatgrows.com" target="_blank" rel="nofollow noopener"><span class="k">AI website builder</span><h3>AI That Grows</h3><p>Answer a few questions and get a small-business website that is built, hosted and grown with new pages each month.</p><span class="g">See how &rarr;</span></a>
+    <a class="nwc" style="--c:#ff5c9a" href="https://aidealfinds.com" target="_blank" rel="nofollow noopener"><span class="k">AI readiness</span><h3>AIDealFinds</h3><p>Can AI agents read your business? Find out what a shopping agent sees when it looks at you.</p><span class="g">Check yours &rarr;</span></a>
+    <a class="nwc" style="--c:#ffd60a" href="https://www.liabilitylocks.com" target="_blank" rel="nofollow noopener"><span class="k">Risk scanner</span><h3>Liability Locks</h3><p>Scans a website for lawsuit risk across ADA, privacy, TCPA and FTC rules.</p><span class="g">Scan a site &rarr;</span></a>
+  </div>
+</div>
+</section>
 
 <!-- ============ THE ORB ============ -->
 <section id="orb">
