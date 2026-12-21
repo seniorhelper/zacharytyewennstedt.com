@@ -1,6 +1,4 @@
-/* ztw.js - shared runtime for zacharytyewennstedt.com
-   nav / equalizer / reveal / runtime email / hardened forms / site bot.
-   One file, injected markup. Do not inline per page. */
+/* Shared by every page: menu, music strip, contact details, forms. */
 (function(){
 'use strict';
 var D=document,W=window;
@@ -27,7 +25,7 @@ function nav(){
   var b=D.getElementById('burger'),m=D.getElementById('mnav'),s=D.getElementById('scrim');
   if(!b||!m)return;
   function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');
-    if(s)s.classList.toggle('on',o);D.body.style.overflow=o?'hidden':'';}
+    if(s)s.classList.toggle('on',o);D.body.style.overflow=o?'hidden':'';if(o){var c=m.querySelector('button.x');if(c)c.focus();}}
   b.addEventListener('click',function(){set(!m.classList.contains('open'));});
   var x=m.querySelector('button.x');if(x)x.addEventListener('click',function(){set(false);});
   if(s)s.addEventListener('click',function(){set(false);});
@@ -60,7 +58,7 @@ function music(){
   var G=null;
   function size(){
     var r=cv.getBoundingClientRect();
-    CW=Math.max(80,Math.round(r.width));CH=Math.max(34,Math.round(r.height));
+    CW=Math.max(80,Math.round(r.width));CH=Math.max(28,Math.round(r.height));
     cv.width=Math.round(CW*dpr);cv.height=Math.round(CH*dpr);
     ctx.setTransform(dpr,0,0,dpr,0,0);G=grad();
   }
@@ -110,7 +108,7 @@ function music(){
     for(var i=0;i<M;i++){
       var xc=(i+.5)/M,z=Math.abs(xc-.5)*2,v=samp(h,z),pkv=samp(pk,z);
       var x=i*bw+(bw-w)/2,up=Math.max(seg,v*maxUp),n=Math.max(1,Math.round(up/cyc));
-      var hue=(hue0+z*250)%360;
+      var hue=(330+z*150+Math.sin(t*.4)*18)%360;
       for(var k=0;k<n;k++){
         var f=k/Math.max(1,n-1);
         ctx.fillStyle='hsl('+hue+',100%,'+(48+f*24)+'%)';
@@ -206,7 +204,7 @@ function wire(f){
     if(bad.length){say('bad','Please fill in the highlighted fields so I can reply.');bad[0].focus();return;}
     var fd=new FormData(f);
     fd.delete('_honey');
-    if(!fd.get('_subject'))fd.set('_subject',f.getAttribute('data-subject')||'zacharytyewennstedt.com enquiry');
+    if(!fd.get('_subject'))fd.set('_subject',f.getAttribute('data-subject')||'zacharytyewennstedt.com inquiry');
     /* Eye To Ad lead net: saves the lead first (lead viewer), then emails the alert. No third-party form service. */
     fd.append('site','zacharytyewennstedt.com');fd.append('page',location.pathname.slice(0,300));fd.append('_t',String(T0));
     fd.append('lead_device',W.innerWidth<760?'phone':'desktop');
@@ -220,6 +218,7 @@ function wire(f){
       .then(function(){
         say('ok','Got it. Your message is on its way to me and I answer everything personally, usually same day. If it is urgent, call 1-800-481-8638.');
         f.reset();if(btn){btn.disabled=false;btn.textContent=btn.dataset.t;}
+        try{W.gtag('event','generate_lead',{form_id:f.id||'form'});}catch(e){}
         if(W.ZTWsent)W.ZTWsent(f);
       })
       .catch(function(){

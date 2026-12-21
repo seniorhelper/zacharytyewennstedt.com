@@ -84,7 +84,7 @@ function drawRow(z,row,L){
   ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.lineTo(c.x,c.y);ctx.lineTo(d.x,d.y);ctx.closePath();ctx.fill();
   if(row.type==='grass'&&!L.night){ctx.fillStyle='rgba(255,255,255,.08)';for(var i=0;i<world.cols;i+=2){var p=proj(i+.2,0,z+.3),q=proj(i+.8,0,z+.3);ctx.fillRect(p.x,p.y-1,Math.max(1,q.x-p.x),1);}}
   if(row.type==='road'&&L.dash){ctx.strokeStyle=L.dash;ctx.lineWidth=Math.max(1,a.s*.03);ctx.setLineDash([a.s*.25,a.s*.2]);var m1=proj(-1,0.01,z+.5),m2=proj(world.cols+1,0.01,z+.5);ctx.beginPath();ctx.moveTo(m1.x,m1.y);ctx.lineTo(m2.x,m2.y);ctx.stroke();ctx.setLineDash([]);}
-  if(row.type==='goal'){var g=proj(world.cols/2,0,z+.5);ctx.fillStyle=L.night?'#ffd93b':'#ff2d78';ctx.font='700 '+Math.max(10,g.s*.16)+'px Unbounded,sans-serif';ctx.textAlign='center';ctx.fillText(L.art?'THE PIPELINE':'THE CUSTOMERS',g.x,g.y-g.s*.05);}
+  if(row.type==='goal'){var g=proj(world.cols/2,0,z+.5);ctx.fillStyle=L.night?'#ffd93b':'#ff2d78';ctx.font='700 '+Math.max(10,g.s*.16)+'px Bagel Fat One,Onest,sans-serif';ctx.textAlign='center';ctx.fillText(L.art?'THE PIPELINE':'THE CUSTOMERS',g.x,g.y-g.s*.05);}
 }
 function drawObstacle(o,L){
   var k=o.kind,x=o.x,z=o.z+.15,d=.7;
@@ -107,9 +107,9 @@ function drawPickup(p,L){
   if(p.got)return;var bob=Math.sin(S.t*3+p.spin)*.08;var x=p.x+.5,z=p.z+.5,y=.35+bob;
   var q=proj(x,y,z),s=q.s*(p.big?.22:.15);
   ctx.save();ctx.translate(q.x,q.y);
-  if(L.item==='star'){ctx.fillStyle='#ffd60a';star(0,0,5,s,s*.45);ctx.fillStyle='#ffb000';ctx.font='700 '+Math.max(8,s*.9)+'px Space Grotesk,sans-serif';ctx.textAlign='center';ctx.fillText('5',0,s*.35);}
+  if(L.item==='star'){ctx.fillStyle='#ffd60a';star(0,0,5,s,s*.45);ctx.fillStyle='#ffb000';ctx.font='700 '+Math.max(8,s*.9)+'px Onest,sans-serif';ctx.textAlign='center';ctx.fillText('5',0,s*.35);}
   else if(L.item==='pin'){ctx.fillStyle='#ff2d78';ctx.beginPath();ctx.arc(0,-s*.4,s*.7,0,7);ctx.fill();ctx.beginPath();ctx.moveTo(-s*.6,-s*.2);ctx.lineTo(s*.6,-s*.2);ctx.lineTo(0,s*.9);ctx.closePath();ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(0,-s*.4,s*.3,0,7);ctx.fill();}
-  else if(L.item==='shield'){ctx.fillStyle='#0b4d9c';ctx.beginPath();ctx.moveTo(-s*.8,-s*.9);ctx.lineTo(s*.8,-s*.9);ctx.lineTo(s*.8,s*.1);ctx.quadraticCurveTo(0,s*1.1,-s*.8,s*.1);ctx.closePath();ctx.fill();ctx.fillStyle='#fff';ctx.font='900 '+Math.max(8,s*.9)+'px Unbounded,sans-serif';ctx.textAlign='center';ctx.fillText('A+',0,s*.25);}
+  else if(L.item==='shield'){ctx.fillStyle='#0b4d9c';ctx.beginPath();ctx.moveTo(-s*.8,-s*.9);ctx.lineTo(s*.8,-s*.9);ctx.lineTo(s*.8,s*.1);ctx.quadraticCurveTo(0,s*1.1,-s*.8,s*.1);ctx.closePath();ctx.fill();ctx.fillStyle='#fff';ctx.font='900 '+Math.max(8,s*.9)+'px Bagel Fat One,Onest,sans-serif';ctx.textAlign='center';ctx.fillText('A+',0,s*.25);}
   else if(L.item==='laptop'){ctx.fillStyle='#2b2b3b';ctx.fillRect(-s*.9,-s*.9,s*1.8,s*1.1);ctx.fillStyle='#63d1ff';ctx.fillRect(-s*.8,-s*.8,s*1.6,s*.9);ctx.fillStyle='#8a8aa0';ctx.fillRect(-s*1.1,s*.2,s*2.2,s*.25);}
   else {ctx.fillStyle='#8b3dff';ctx.fillRect(-s*1.1,-s*.35,s*2.2,s*.7);ctx.fillStyle='#b98cff';ctx.fillRect(-s*1.2,-s*.5,s*.4,s*1);ctx.fillRect(s*.8,-s*.5,s*.4,s*1);}
   ctx.restore();
@@ -134,7 +134,7 @@ function drawZach(L){
 function drawChaser(L){
   var c=world.chaser;if(!c)return;var x=c.x+.2,z=c.z+.2;
   box(x+.08,z+.1,.4,.4,.5,'#8a5a2b','#5a3a17','#a87441');box(x+.1,z+.1,.36,.4,.34,'#e8b9a0','#b88c74','#f2c9b2',.5);box(x+.08,z+.08,.4,.44,.1,'#222','#000','#333',.84);
-  var t=proj(x+.28,1.05,z+.2);ctx.fillStyle='#fff';ctx.font='700 '+Math.max(9,t.s*.09)+'px Space Grotesk,sans-serif';ctx.textAlign='center';ctx.fillText('"Buy leads!"',t.x,t.y);
+  var t=proj(x+.28,1.05,z+.2);ctx.fillStyle='#fff';ctx.font='700 '+Math.max(9,t.s*.09)+'px Onest,sans-serif';ctx.textAlign='center';ctx.fillText('"Buy leads!"',t.x,t.y);
 }
 
 /* ---------- old-skool renderer (top-down, 16-bit) ---------- */
@@ -205,13 +205,13 @@ function levelDone(){S.running=false;S.score+=1000;beep(660,.15,'triangle');setT
 function move(dx,dz){if(!S.running||S.paused||S.dead)return;var p=world.player;if(p.hop<1)return;var nx=p.x+dx,nz=p.z+dz;if(nx<0||nx>world.cols-1||nz<0||nz>world.lanes-1)return;p.x=nx;p.z=nz;p.hop=0;p.dir=dx?(dx>0?1:-1):0;if(dz>0)S.score+=10;beep(dz>0?520:420,.06,'square');hud();}
 
 /* ---------- HUD / overlays ---------- */
-function hud(){var L=LEVELS[S.lvl];$('zg-lvl').textContent='Level '+(S.lvl+1)+' · '+L.name;$('zg-lives').textContent='♥'.repeat(Math.max(0,S.lives));$('zg-score').textContent=S.score.toLocaleString('en-US');
+function hud(){var L=LEVELS[S.lvl];$('zg-lvl').textContent='Level '+(S.lvl+1)+': '+L.name;$('zg-lives').textContent='♥'.repeat(Math.max(0,S.lives));$('zg-score').textContent=S.score.toLocaleString('en-US');
   var got=world.pickups.filter(function(p){return p.got;}).length;$('zg-items').textContent=got+'/'+world.pickups.length+' '+L.itemName+(got===1?'':'s');}
 function show(which){var o=$('zg-ov');o.hidden=false;var L=LEVELS[S.lvl];var h='';
-  if(which==='start')h='<h3>Zach Gets to the Customers</h3><p>Cross five worlds to reach the customers. Collect what a growing business needs on the way: reviews, citations, the BBB A+, a website, a pipeline. Arrow keys, WASD, swipe, or the pad below.</p><button type="button" data-a="start">Start — Level 1: '+LEVELS[0].name+'</button>';
-  else if(which==='next')h='<h3>Level '+(S.lvl+1)+' clear!</h3><p>You collected '+world.pickups.filter(function(p){return p.got;}).length+' '+L.itemName+'s. Next: <b>'+LEVELS[S.lvl+1].name+'</b> — '+LEVELS[S.lvl+1].sub+'.</p><button type="button" data-a="next">Keep going →</button>';
-  else if(which==='over')h='<h3>The customers went to whoever answered first.</h3><p>Score '+S.score.toLocaleString('en-US')+'. That is what waiting looks like in real life too — but here you get another go.</p><button type="button" data-a="restart">Try again</button> <a class="zg-lnk" href="https://eyetoad.com/free-seo-audit/" rel="noopener">Or skip the game and get the real audit →</a>';
-  else if(which==='won')h='<h3>You reached the customers. 🎉</h3><p>Reviews, citations, the BBB A+, a website and a pipeline — the five things a business needs to be found and chosen. Score '+S.score.toLocaleString('en-US')+'.</p><p><b>Real life has a shortcut:</b> we build all five for actual businesses.</p><a class="zg-btn" href="https://eyetoad.com/free-seo-audit/" rel="noopener">Get the free audit at Eye To Ad Media →</a> <button type="button" data-a="restart">Play again</button>';
+  if(which==='start')h='<h3>Zach Gets to the Customers</h3><p>Cross five worlds to reach the customers. Collect what a growing business needs on the way: reviews, citations, the BBB A+, a website, a pipeline. Arrow keys, WASD, swipe, or the pad below.</p><button type="button" data-a="start">Start level 1: '+LEVELS[0].name+'</button>';
+  else if(which==='next')h='<h3>Level '+(S.lvl+1)+' clear!</h3><p>You collected '+world.pickups.filter(function(p){return p.got;}).length+' '+L.itemName+'s. Next: <b>'+LEVELS[S.lvl+1].name+'</b>: '+LEVELS[S.lvl+1].sub+'.</p><button type="button" data-a="next">Keep going</button>';
+  else if(which==='over')h='<h3>The customers went to whoever answered first.</h3><p>Score '+S.score.toLocaleString('en-US')+'. That is what waiting looks like in real life too, but here you get another go.</p><button type="button" data-a="restart">Try again</button> <a class="zg-lnk" href="https://eyetoad.com/free-seo-audit/" rel="noopener">Or skip the game and get the real audit</a>';
+  else if(which==='won')h='<h3>You reached the customers.</h3><p>Reviews, citations, the BBB A+, a website and a pipeline: the five things a business needs to be found and chosen. Score '+S.score.toLocaleString('en-US')+'.</p><p><b>Real life has a shortcut:</b> we build all five for actual businesses.</p><a class="zg-btn" href="https://eyetoad.com/free-seo-audit/" rel="noopener">Get the free audit at Eye To Ad Media</a> <button type="button" data-a="restart">Play again</button>';
   o.innerHTML=h;}
 function hide(){$('zg-ov').hidden=true;}
 D.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;var a=b.getAttribute('data-a');

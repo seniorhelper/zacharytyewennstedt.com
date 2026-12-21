@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Custom Website Cost Calculator: Price a Project | Zach Wennstedt</title>
+<meta name="description" content="What does a custom website cost? Get an instant ballpark, compare subscribe-to-own from $99 a month, and build a marketing package in four questions.">
+<meta name="author" content="Zachary Tye Wennstedt">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<link rel="canonical" href="https://zacharytyewennstedt.com/build-my-package/">
+<meta property="og:site_name" content="Zachary Tye Wennstedt">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Custom Website Cost Calculator: Price a Project | Zach Wennstedt">
+<meta property="og:description" content="What does a custom website cost? Get an instant ballpark, compare subscribe-to-own from $99 a month, and build a marketing package in four questions.">
+<meta property="og:url" content="https://zacharytyewennstedt.com/build-my-package/">
+<meta property="og:image" content="https://zacharytyewennstedt.com/images/mars/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Custom Website Cost Calculator: Price a Project | Zach Wennstedt">
+<meta name="twitter:description" content="What does a custom website cost? Get an instant ballpark, compare subscribe-to-own from $99 a month, and build a marketing package in four questions.">
+<meta name="twitter:image" content="https://zacharytyewennstedt.com/images/mars/og.jpg">
+<meta name="geo.region" content="US-CO">
+<meta name="geo.placename" content="Denver, Colorado">
+<meta name="theme-color" content="#fff5f1">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
+<link rel="apple-touch-icon" href="/images/favicon-180.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bagel-fat-one.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/onest.woff2" crossorigin>
+<link rel="stylesheet" href="/css/ztw.css?v=3">
+<style>
+.ph{padding:clamp(28px,4.6vw,70px) 0 clamp(40px,5.4vw,80px);position:relative;overflow:hidden}
+.ph h1{font-size:clamp(39px,5.3vw,78px);line-height:1;margin-bottom:.32em}
+.one{font-size:clamp(18px,1.65vw,22px);font-weight:600;line-height:1.42;max-width:29em;margin:0 0 22px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,4.4vw,66px);align-items:center}
+.duo.top{align-items:start}.w57{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.w75{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.duo>img{margin-left:auto;margin-right:auto}
+.ph h1 a,.sec h2 a{color:inherit}
+.torn{position:relative}
+.torn::before{content:"";position:absolute;left:0;right:0;top:-37px;height:38px;background:inherit;clip-path:polygon(0 100%,0 40%,6% 0,15% 52%,24% 18%,37% 70%,49% 22%,58% 60%,70% 8%,81% 58%,91% 20%,100% 50%,100% 100%);z-index:1}
+.answer{max-width:46em;font-size:18px}
+.said{font-family:var(--fd);font-size:clamp(26px,3vw,42px);line-height:1.12;margin:0 0 .4em;text-wrap:balance}
+.nw{white-space:nowrap}
+.ask{font-size:19px;font-weight:700;margin:22px 0 0;max-width:30em}
+.more{margin:26px 0 0;font-weight:600}.more a{margin-right:20px;display:inline-block;line-height:1.35;margin-bottom:9px}
+.fine{font-size:15.5px;color:var(--tm);margin:12px 0 0}
+.ticks{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+.ticks li,.nope li{padding-left:36px;position:relative}
+.ticks li::before,.nope li::before{content:"";position:absolute;left:0;top:3px;width:23px;height:21px;border-radius:9px 7px 10px 8px;background:var(--slime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%232a1038' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/19px no-repeat;box-shadow:inset 0 -2px 0 rgba(42,16,56,.18)}
+.nope{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+.nope li::before{background:#ff9a86 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7L7 17' fill='none' stroke='%232a1038' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.slab{background:#fff;border-radius:34px 28px 38px 26px;padding:clamp(20px,2.7vw,36px)}
+.slab>:last-child{margin-bottom:0}
+.tool label,.lb{display:block;font-weight:700;font-size:16px;margin:14px 0 6px;color:var(--tx)}
+.tool input[type=number],.tool input[type=text],.tool input[type=tel],.tool input[type=email],.tool select,.tool textarea{width:100%;font:500 16px/1.4 var(--ff);padding:13px 14px;border:2px solid #b89cc2;border-radius:16px 14px 17px 13px;background:#fff;color:var(--tx);min-height:50px}
+.tool textarea{min-height:92px;resize:vertical}
+.tool input[type=range]{width:100%;accent-color:var(--grape);height:32px;margin:0}
+.tool :is(input,select,textarea):focus{outline:3px solid #b9d3ff;border-color:var(--dusk)}
+.out{margin-top:18px;background:var(--mint);border-radius:22px 17px 24px 16px;padding:18px 20px;line-height:1.55;font-size:17px}
+.out>div+div{margin-top:9px}
+.nudge{margin:14px 0 0;font-size:16px;color:var(--tm)}.nudge a{font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:9px}
+.opt{font:700 16.5px/1.2 var(--ff);color:var(--plum);background:#f3e6f3;border:0;padding:12px 16px 14px;border-radius:16px 13px 17px 12px;cursor:pointer;box-shadow:inset 0 -3px 0 rgba(42,16,56,.12)}
+.opt:hover{background:#e6d2ee}.opt.on,.opt[aria-pressed=true]{background:var(--grape);color:#fff}
+.qa{background:var(--chalk)}
+.qa .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:18px 50px}
+.qa details{border-bottom:3px dotted #dcbfd8;padding:4px 0}
+.qa summary{font-weight:700;font-size:19px;cursor:pointer;padding:14px 0;line-height:1.35}
+.qa details p{max-width:44em;color:var(--tm)}
+.end{padding:clamp(50px,6vw,88px) 0;position:relative}
+.end h2{max-width:15em}.end p{max-width:38em;font-size:18.5px}
+.end .in{display:grid;grid-template-columns:1fr auto;gap:20px 60px;align-items:center}
+.end .more a{color:var(--plum)}
+.end img{width:clamp(150px,20vw,270px);height:auto}
+@media(max-width:940px){.duo,.w57,.w75,.qa .in{grid-template-columns:minmax(0,1fr)}.qa .in{gap:0}}
+@media(max-width:600px){.end .in{grid-template-columns:1fr}.end img{width:170px}.ph h1{font-size:clamp(37px,10.6vw,52px)}.one{font-size:17.5px;margin-bottom:18px}}
+
+.bp-h{background:linear-gradient(150deg,#ffd35a,#ffb27d)}.bp-h h1{font-size:clamp(36px,4.3vw,62px)}
+.bpg{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:'t q' 'b q';grid-template-rows:auto 1fr;gap:26px clamp(26px,4.4vw,66px)}.bpt{grid-area:t}.bill{grid-area:b}.qs{grid-area:q;align-self:start}.qnum{font-family:var(--fd);font-size:clamp(50px,6.2vw,92px);line-height:1;margin:2px 0 8px;font-variant-numeric:tabular-nums}.qnum span{font-size:.4em!important}.bill .fine{color:#4d2f3d;max-width:32em}.bill dl{margin:0 0 20px}.bill dl div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:7px 0;border-top:3px dotted #c98a45}.bill dd{margin:0;font-weight:700}
+.qq+.qq{margin-top:24px}.qq h2,.qq h3{font-size:clamp(22px,2.1vw,28px);margin-bottom:12px}
+.mq{display:none;font-family:var(--fd);font-size:36px;line-height:1;margin:22px 0 0}
+.doors{display:grid;grid-template-columns:5fr 7fr;gap:18px;margin-top:24px}.dr{font:400 17px/1.5 var(--ff);color:var(--tx);text-align:left;border:0;cursor:pointer;padding:30px 32px 32px;border-radius:150px 130px 28px 24px/110px 120px 28px 24px;transition:transform .15s;display:flex;flex-direction:column;gap:14px}.dr:hover{transform:translateY(-4px)}.dA{background:#cfc9d6;box-shadow:inset 0 -9px 0 #a9a1b3;padding-top:52px}.dB{background:var(--slime);box-shadow:inset 0 -9px 0 var(--slime2);padding-top:46px}.dr b{font-family:var(--fd);font-weight:400;font-size:clamp(28px,3.3vw,46px);line-height:1.05}.dr .ticks,.dr .nope{margin:0}.dr .ticks span,.dr .nope span{display:block;padding-left:34px;position:relative}
+.dr .ticks span::before,.dr .nope span::before{content:"";position:absolute;left:0;top:3px;width:22px;height:20px;border-radius:9px 7px 10px 8px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%232a1038' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}.dr .nope span::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7L7 17' fill='none' stroke='%232a1038' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E")}
+.dr.sel{outline:7px solid var(--plum);outline-offset:4px}.fout{margin-top:26px;background:#fff;border-radius:32px 26px 36px 24px;padding:26px 30px 28px}.fout h3{font-size:clamp(25px,2.8vw,38px)}.fout p{max-width:50em}.fout p:last-child{margin:0}
+.ins{list-style:none;margin:28px 0 0;padding:0;columns:2;column-gap:54px}.ins li{break-inside:avoid;padding:18px 0 20px;border-top:3px dotted #dcbfd8}.ins h3{font-size:clamp(24px,2.5vw,33px);margin-bottom:.25em}.ins p{margin:0}
+.rl{display:flex!important;justify-content:space-between;align-items:baseline;gap:14px;margin:18px 0 0}.rl b{font-family:var(--fd);font-weight:400;font-size:28px}
+.res{margin:0}.res div{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:13px 0;border-bottom:3px dotted #4c9322;font-size:18px;font-weight:600}.res dd{margin:0;font-family:var(--fd);font-weight:400;font-size:30px;font-variant-numeric:tabular-nums}.res .bigr{display:block;border:0;padding-top:22px}.res .bigr dd{font-size:clamp(56px,7vw,104px);line-height:1}
+.solar canvas{width:100%;aspect-ratio:1;max-width:520px;margin:0 auto;display:block}.sfs{display:grid;gap:9px;margin-top:20px}.surf{font:400 16.5px/1.45 var(--ff);text-align:left;border:0;background:#fff;color:var(--tx);border-radius:20px 17px 22px 16px;padding:13px 20px 15px;cursor:pointer;box-shadow:inset 0 -4px 0 rgba(42,16,56,.1)}.surf b{font-family:var(--fd);font-weight:400;font-size:22px;line-height:1.15}.surf span{display:none;margin-top:4px}.surf.on{background:var(--plum);color:#fff}.surf.on span{display:block;color:#e4d6ec}
+.pbar{height:20px;background:#f0e2f0;border-radius:11px 9px 12px 8px;overflow:hidden;margin-bottom:24px}.pbar i{display:block;height:100%;width:0;background:var(--slime);border-radius:inherit;transition:width .3s}.pqs{display:grid;grid-template-columns:1fr 1fr;gap:26px 44px}.pqs .qq+.qq{margin:0}
+.pk-res{display:none;grid-template-columns:7fr 6fr;gap:20px 44px;background:var(--mint);border-radius:30px 24px 34px 22px;padding:26px 30px 30px;margin-top:28px!important}.pk-res.on{display:grid}.pk-res h3{font-size:clamp(28px,3.3vw,46px)}.pk-res .ticks{margin:0;align-content:center}
+.own{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:34px}.own li{border-top:9px solid var(--lava);padding-top:18px;border-radius:5px 7px 0 0}.own li:nth-child(2){border-color:var(--grape)}.own li:nth-child(3){border-color:var(--dusk)}.own p{margin:0}
+.hwc{font-family:var(--fd);font-size:clamp(50px,6vw,84px);line-height:1;margin:20px 0 8px;color:#b8391f;font-variant-numeric:tabular-nums}
+@media(max-width:940px){.bpg{grid-template-columns:minmax(0,1fr);grid-template-areas:'t' 'q' 'b';grid-template-rows:none}.mq{display:block}.doors,.pqs,.own{grid-template-columns:1fr}.pk-res.on{grid-template-columns:1fr}.ins{columns:1}.own{gap:22px}.solar canvas{max-width:360px}#storm svg{display:none}}
+@media(max-width:600px){.bill dl div{grid-template-columns:120px 1fr}.dr{padding:44px 22px 26px;border-radius:90px 80px 26px 22px/80px 90px 26px 22px}.pk-res{padding:22px 20px 24px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://zacharytyewennstedt.com/build-my-package/#page", "url": "https://zacharytyewennstedt.com/build-my-package/", "name": "Price a Project: What a Custom Website Costs", "description": "What does a custom website cost? Get an instant ballpark, compare subscribe-to-own from $99 a month, and build a marketing package in four questions.", "isPartOf": {"@id": "https://zacharytyewennstedt.com/#website"}, "about": {"@id": "https://zacharytyewennstedt.com/#zach"}, "author": {"@id": "https://zacharytyewennstedt.com/#zach"}, "inLanguage": "en-US", "dateModified": "2026-12-20", "primaryImageOfPage": "https://zacharytyewennstedt.com/images/mars/og.jpg"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zacharytyewennstedt.com/"}, {"@type": "ListItem", "position": 2, "name": "Price a Project: What a Custom Website Costs", "item": "https://zacharytyewennstedt.com/build-my-package/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a custom website cost?", "acceptedAnswer": {"@type": "Answer", "text": "Custom hand-coded websites start at $99 per month on the subscribe-to-own program: you subscribe, and after 2 to 4 years you have the option to buy the site at its fair market value. Rates move with size, complexity and how much optimization work is built in. You can also buy a site outright, and full custom builds run $30,000 to $100,000 depending on scope. SEO and AI optimization programs are quoted to your budget, company and goals rather than sold from a fixed menu."}}, {"@type": "Question", "name": "What if I only need something small?", "acceptedAnswer": {"@type": "Answer", "text": "Then don’t overbuy. A DIY builder from $5.99 a month or WordPress hosting at buyweburl.com can get you live this week. I’ll tell you that before I quote anything."}}, {"@type": "Question", "name": "Can a website quote jobs automatically?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I have built instant quoting engines for bath remodels, shower kits and website builds. The visitor answers a handful of questions, sees a real number or range on the spot, and you receive the full breakdown with their contact details. There is a working one at the top of this page."}}, {"@type": "Question", "name": "Do I have to have a hand-coded site, or can you work in WordPress?", "acceptedAnswer": {"@type": "Answer", "text": "Your call entirely. Hand-coding is what I specialize in and what I will recommend when the goal is speed, search and doing something nobody else in your industry has. But if you already run WordPress, Wix, Shopify or Webflow and your team knows it, I will happily build and optimize inside it rather than force a migration you did not ask for. The platform matters far less than whether the thing is built to convert."}}, {"@type": "Question", "name": "Can you build an AI chatbot trained on my business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Not a generic widget, but a chatbot briefed on your brand, your services, your pricing rules, your objection answers and your sense of humor, so it sounds like your best salesperson rather than a help desk. It can qualify a visitor, answer real questions and hand a warm lead straight to you."}}, {"@type": "Question", "name": "What does a fractional CMO actually do?", "acceptedAnswer": {"@type": "Answer", "text": "A fractional CMO is a senior marketing leader you share instead of hire. I set the strategy, build the systems that generate leads, train the people who answer the phone, and stay accountable for the number, at a fraction of the cost of a full-time chief marketing officer, and without the recruiting risk."}}, {"@type": "Question", "name": "Do you guarantee first page rankings?", "acceptedAnswer": {"@type": "Answer", "text": "No, and you should walk away from anyone who does. Google’s own guidance says nobody can guarantee a number one ranking. What I promise instead is that I put your business first, work on it as if it were my own company, give you the technology and marketing skill I have, and genuinely try to grow the company."}}, {"@type": "Question", "name": "Do you only work with Colorado companies?", "acceptedAnswer": {"@type": "Answer", "text": "No. I am headquartered in Denver, Colorado, and grow businesses worldwide, including companies across the US and in Belize, Costa Rica, the Dominican Republic and Hawaii, in English and Spanish."}}, {"@type": "Question", "name": "What makes you different from a marketing agency?", "acceptedAnswer": {"@type": "Answer", "text": "I run real companies outside of marketing (a bath remodeling business, a portfolio of keyword domains, a virtual reality mall) and I test every tactic on those before a client is ever billed for it. I have also been burned by agencies myself and made my own expensive mistakes, which is why I will tell you when something is not worth doing."}}], "@id": "https://zacharytyewennstedt.com/build-my-package/#faq"}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ47BBZSY0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WZ47BBZSY0');</script>
+<script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="mbar">
+  <button id="mplay" type="button" aria-label="Play background music">&#9654;</button>
+  <canvas id="eq" aria-hidden="true"></canvas>
+  <div class="mvol">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.500 3A4.500 4.500 0 0 0 14 8v8a4.500 4.500 0 0 0 2.500-4z"/></svg>
+    <label for="mvol" style="position:absolute;left:-9999px">Volume</label>
+    <input type="range" id="mvol" min="0" max="100" value="70">
+  </div>
+  <div class="mnow"><b>Press play</b><span>It sets the mood</span></div>
+  <div id="ytp" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px"></div>
+</div>
+<header>
+  <div class="hdr">
+    <a class="brand" href="/" aria-label="Zachary Tye Wennstedt, home"><img src="/images/ztw-logo-760.webp" alt="Zachary Tye Wennstedt" width="760" height="277"></a>
+    <nav class="main" aria-label="Primary"><a href="/labyrinth/">Find Zach VR</a><a href="/video-game-developer/">Game Developer</a><a href="/web-designer/">Web Designer</a><a href="/what-i-build/">AI &amp; Automation</a><a href="/fractional-cmo/">Fractional CMO</a><a href="/projects/">Projects</a><a href="tel:+18004818638" class="htel">1-800-481-8638</a><a href="/lets-talk/" class="cta">Let&rsquo;s talk</a></nav>
+    <a href="tel:+18004818638" class="htel-m">1-800-481-8638</a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div id="scrim"></div>
+<nav id="mnav" aria-label="Mobile">
+  <div class="mhd"><img src="/images/ztw-logo-760.webp" alt="Zachary Tye Wennstedt" width="760" height="277" loading="lazy"><button class="x" type="button" aria-label="Close menu">&times;</button></div>
+  <a href="/labyrinth/">Find Zach: the VR labyrinth</a>
+  <a href="/video-game-developer/">Video game developer</a>
+  <a href="/arcade/">The arcade</a>
+  <a href="/web-designer/">Web designer</a>
+  <a href="/what-i-build/">AI &amp; automation</a>
+  <a href="/fractional-cmo/">Fractional CMO</a>
+  <a href="/seo-expert/">SEO expert</a>
+  <a href="/conversion-optimization/">Conversion optimization</a>
+  <a href="/marketing-tools/">Free marketing tools</a>
+  <a href="/sales-tools/">Free sales tools</a>
+  <a href="/build-my-package/" aria-current="page">Price a project</a>
+  <a href="/projects/">Projects</a>
+  <a href="/films/">Films &amp; music</a>
+  <a href="/my-story/">My story</a>
+  <a href="/lets-talk/" class="cta">Let&rsquo;s talk</a>
+</nav>
+
+<main id="main">
+<section class="ph bp-h" id="quote"><div class="wrap bpg">
+  <div class="bpt"><h1>What does a custom website cost? Push the buttons.</h1>
+  <p class="one">From $99 a month. Three questions, no email, a ballpark right now.</p>
+  <div class="row"><a class="btn btn-d" href="#pack" id="qGo">Get a real number</a><a class="btn btn-l" href="tel:+18004818638">Call 1-800-481-8638</a></div></div>
+  <div class="bill"><p class="lb" style="margin:0">Your ballpark</p><p class="qnum" id="qNum">from $99<span> /mo</span></p><p id="qSub" class="fine" style="margin:0 0 16px"></p>
+    <dl><div><dt>Build</dt><dd id="qL1"></dd></div><div><dt>AI layer</dt><dd id="qL2"></dd></div><div><dt>Visibility</dt><dd id="qL3"></dd></div><div><dt>Typical build time</dt><dd id="qL4"></dd></div></dl></div>
+  <div class="slab qs"><div class="qq"><h2>1. What do you need built?</h2><div class="opts" data-q="type">
+            <button type="button" class="opt on" data-v="0" data-w="1" data-l="Brochure site, up to 5 pages">Small site</button>
+            <button type="button" class="opt" data-v="60" data-w="2" data-l="Multi-page marketing site">Bigger site</button>
+            <button type="button" class="opt" data-v="150" data-w="3" data-l="Site plus custom tools and calculators">Site + tools</button>
+            <button type="button" class="opt" data-v="320" data-w="4" data-l="Web app or custom platform">Web app</button>
+          </div></div><div class="qq"><h2>2. How smart should it be?</h2><div class="opts" data-q="ai">
+            <button type="button" class="opt on" data-v="0" data-l="No AI layer">Just the site</button>
+            <button type="button" class="opt" data-v="90" data-l="Chatbot trained on your business">Add a chatbot</button>
+            <button type="button" class="opt" data-v="220" data-l="Chatbot plus AI agents and automation">Chatbot + agents</button>
+          </div></div><div class="qq"><h2>3. Do you want to be found?</h2><div class="opts" data-q="seo">
+            <button type="button" class="opt on" data-v="0" data-l="Not yet, build first">Not yet</button>
+            <button type="button" class="opt" data-v="250" data-l="Search and map optimization">SEO + maps</button>
+            <button type="button" class="opt" data-v="500" data-l="Search, maps, AI and generative engines">All five surfaces</button>
+          </div></div>
+    <p class="mq" id="qM" aria-hidden="true"></p><p class="fine">This is a ballpark built from what jobs like yours have run, and nothing here is a contract. Everything is <b>subscribe-to-own with an option to buy</b>, or buy the site outright. I will tell you if you are buying more than you need.</p></div>
+</div></section>
+
+<section class="sec torn" id="fork" style="background:var(--lilac)"><div class="wrap">
+  <h2 style="max-width:13em">There are two kinds of website. Pick a door.</h2>
+  <p class="lede">I&rsquo;ll tell you what it really costs you.</p>
+  <div class="doors"><button type="button" class="dr dA" data-door="a" aria-pressed="false"><b>The plain one</b><span>Looks fine. Loads slow. Nobody finds it. It answers no questions, books no jobs and does nothing at 2am.</span><span class="nope"><span>Buried past page one, so nobody sees it</span><span>Never mentioned by ChatGPT or an AI answer</span><span>Visitors leave with their question unanswered</span><span>Every lead depends on you being awake</span><span>You pay for it monthly either way</span></span></button>
+  <button type="button" class="dr dB" data-door="b" aria-pressed="false"><b>The one that works for you</b><span>A salesperson that never sleeps, never calls in sick and never forgets the pitch, because you wrote it.</span><span class="ticks"><span>A chatbot trained on your brand, scripts and humor</span><span>AI agents that qualify, route and follow up</span><span>Quotes projects online, instantly, while they&rsquo;re hot</span><span>Built to be cited by AI, not just crawled by Google</span><span>Automation coded in, not bolted on</span></span></button></div>
+  <div class="fout" id="forkOut" aria-live="polite"><h3>Tap a door.</h3><p>Go on. One of them is the website you already pay for.</p></div>
+</div></section>
+
+<section class="sec" id="build" style="background:var(--chalk)"><div class="wrap">
+  <h2>What&rsquo;s inside door two</h2>
+  <p class="lede" style="max-width:40em">Not a services list. These are things I have built that run in production right now, on sites you can click into today.</p>
+  <ul class="ins"><li><h3>A chatbot that sells like you</h3><p>Trained on your brand, your services, your pricing rules, your objection answers, even your sense of humor. It qualifies the visitor and hands you a warm lead. I have nine of these live right now.</p></li><li><h3>AI agents that do the task</h3><p>Not a chat window, a worker. Sort the inbox, qualify the lead, chase the quote, update the sheet, draft the follow-up. It happens whether you remember or not.</p></li><li><h3>Automation coded in, not bolted on</h3><p>Forms that route themselves. Photos compressed on the phone before upload. Estimates that print to PDF. Follow-ups that fire on their own. All in the page, no monthly software tax.</p></li><li><h3>Found on all five surfaces</h3><p>Classic search, the map pack, AI Overviews, generative engines like ChatGPT and Perplexity, and the agents that shortlist vendors for a buyer. Ranking on one of five is not being found.</p></li><li><h3>Conversion work on the whole path</h3><p>Offer, first screen, proof, friction, speed of reply. Button color is the last one percent. I fix the ninety-nine first, because traffic that does not convert is an expensive hobby.</p></li><li><h3>3D, VR and the strange stuff</h3><p>Walk-in 3D worlds, browser games, interactive tools that make people stay. I built a global VR shopping mall. If you can describe it, I will usually take a run at it.</p></li></ul>
+  <p style="margin:26px 0 0"><a class="btn btn-d" href="/what-i-build/">Try the live demos</a></p>
+</div></section>
+
+<section class="sec" id="worth" style="background:var(--slime)"><div class="wrap">
+  <h2 style="max-width:15em">Before price: what is being the answer worth to you?</h2>
+  <p style="font-size:18.5px;max-width:42em">Move the sliders to your own numbers. This is not a projection of what I will do. It is the arithmetic of your own business, so you can decide what the problem is worth solving.</p>
+  <div class="duo top" style="margin-top:26px"><div class="slab tool">
+    <label class="rl" for="v1" style="margin-top:0"><span>New customers a month</span><b id="v1l">5</b></label><input type="range" id="v1" min="1" max="60" value="5">
+    <label class="rl" for="v2"><span>Average job or sale value</span><b id="v2l">$4,500</b></label><input type="range" id="v2" min="100" max="40000" step="100" value="4500">
+    <label class="rl" for="v3"><span>Years they stay a customer</span><b id="v3l">3</b></label><input type="range" id="v3" min="1" max="15" value="3">
+    <label class="rl" for="v4"><span>Repeat purchases per year</span><b id="v4l">1</b></label><input type="range" id="v4" min="1" max="24" value="1"></div>
+  <dl class="res" aria-live="polite"><div><dt>Added revenue per month</dt><dd id="r1"></dd></div><div><dt>Added revenue per year</dt><dd id="r2"></dd></div><div><dt>Lifetime value of one customer</dt><dd id="r3"></dd></div><div><dt>One extra customer a week, per year</dt><dd id="r4"></dd></div><div class="bigr"><dt>What six more months of waiting costs</dt><dd id="r5"></dd></div></dl></div>
+</div></section>
+
+<section class="sec" id="holo" style="background:#bfe0ff"><div class="wrap duo">
+  <div class="solar"><canvas id="holoCv" role="img" aria-label="Five moons, one for each place customers search, orbiting your business"></canvas></div>
+  <div><h2>Five places to be found. One answer: you.</h2><p style="font-size:18px">Your buyer does not &ldquo;search&rdquo; anymore. They ask. Ranking on one surface out of five is not being found. It is being lucky.</p>
+  <div class="sfs"><button type="button" class="surf on" aria-pressed="true"><b>Classic search</b><span>The blue links. Still the biggest single source of buying traffic, and still where trust gets built.</span></button><button type="button" class="surf" aria-pressed="false"><b>The map pack</b><span>Three listings above everything else. For a local business this is the whole game, and it is won differently.</span></button><button type="button" class="surf" aria-pressed="false"><b>AI Overviews</b><span>Google answers before the links load. If you are not in the answer, the click never happens.</span></button><button type="button" class="surf" aria-pressed="false"><b>Generative engines</b><span>ChatGPT, Perplexity, Grok. They name a handful of companies. Being one of them is engineered, not accidental.</span></button><button type="button" class="surf" aria-pressed="false"><b>Agentic search</b><span>An assistant shortlists vendors and acts for the buyer. Your site has to be readable by something that never sees your design.</span></button></div>
+  <p style="margin:18px 0 0"><a href="/fractional-cmo/#surfaces" class="btn btn-d">How I work all five</a></p></div>
+</div></section>
+
+<section class="sec torn" id="pack" style="background:var(--sun)"><div class="wrap">
+  <h2 style="max-width:14em">Build the package your company actually needs.</h2>
+  <p class="lede" style="color:#3d2348;max-width:40em">Four questions. Then I&rsquo;ll show you what I would recommend and roughly what it runs. No email required to see it.</p>
+  <div class="slab" style="margin-top:22px"><div class="pbar"><i id="pkBar"></i></div>
+    <div class="pqs"><div class="qq"><h3>1. What are you running?</h3><div class="opts" data-p="biz">
+        <button type="button" class="opt" data-v="local" data-l="Local service business">Local service business</button>
+        <button type="button" class="opt" data-v="multi" data-l="Multi-location or regional">Multi-location / regional</button>
+        <button type="button" class="opt" data-v="ecom" data-l="Ecommerce or product">Ecommerce / product</button>
+        <button type="button" class="opt" data-v="pro" data-l="Professional practice">Professional practice</button>
+        <button type="button" class="opt" data-v="new" data-l="Brand new venture">Brand new venture</button>
+      </div></div><div class="qq"><h3>2. What hurts most right now?</h3><div class="opts" data-p="pain">
+        <button type="button" class="opt" data-v="found" data-l="Nobody finds us">Nobody finds us</button>
+        <button type="button" class="opt" data-v="conv" data-l="Traffic but no calls">Traffic, but no calls</button>
+        <button type="button" class="opt" data-v="site" data-l="The website is embarrassing">The site is embarrassing</button>
+        <button type="button" class="opt" data-v="lead" data-l="Leads leak before they close">Leads leak before closing</button>
+        <button type="button" class="opt" data-v="time" data-l="No time to run marketing">No time to run any of it</button>
+      </div></div><div class="qq"><h3>3. Who is doing the marketing today?</h3><div class="opts" data-p="who">
+        <button type="button" class="opt" data-v="me" data-l="Me, between everything else">Me, between everything else</button>
+        <button type="button" class="opt" data-v="staff" data-l="Someone on staff">Someone on staff</button>
+        <button type="button" class="opt" data-v="agency" data-l="An agency I am unsure about">An agency I am unsure about</button>
+        <button type="button" class="opt" data-v="none" data-l="Honestly, nobody">Honestly, nobody</button>
+      </div></div><div class="qq"><h3>4. How fast do you need to move?</h3><div class="opts" data-p="speed">
+        <button type="button" class="opt" data-v="now" data-l="Yesterday">Yesterday</button>
+        <button type="button" class="opt" data-v="q" data-l="This quarter">This quarter</button>
+        <button type="button" class="opt" data-v="look" data-l="Just looking for now">Just looking for now</button>
+      </div></div></div>
+    <div class="pk-res" id="pkRes" aria-live="polite"><div><p class="lb" style="margin:0 0 4px">My recommendation</p><h3 id="pkName">Your package</h3><p id="pkDesc"></p><p id="pkPrice"></p><a href="/lets-talk/" class="btn btn-d" id="pkGo">Send this to Zach</a></div><ul id="pkList" class="ticks"></ul></div></div>
+</div></section>
+
+<section class="sec" id="selling" style="background:var(--sky)"><div class="wrap">
+  <div class="duo top"><div><h2>Marketing gets them to call. Selling is what happens next.</h2><p>Before I built a single website I was a sales manager for multi-million dollar plumbing companies, then ran the sales teams inside national remodeling companies. That is not a line on a bio. It is the reason the rest of this works.</p></div>
+  <div><p class="said">Most companies do not have a lead problem. They have a follow-up problem.</p><p>A sales makeover fixes the whole chain at once: the process, the scripts, the objection answers, the follow-up cadence and the technology that runs it when nobody is in the office. Turnkey, consistent, and the same across the whole organization.</p></div></div>
+  <ul class="own"><li><h3>Sales training, US and Canada</h3><p>Systematic selling with the psychology built into the presentation, so every rep delivers the same strong version rather than their own improvised one. In-person ride-alongs included when that is what a team actually needs.</p></li><li><h3>A 200-objection engine, free</h3><p>Every objection I have heard in twenty years, with answers that work, on <a href="https://mysaleshelp.com/" target="_blank" rel="noopener">mysaleshelp.com</a>, plus a spin wheel, a glossary and sales arcade games. Go break it.</p></li><li><h3>Then wire the pitch into the website</h3><p>The real unlock: a chatbot trained on your scripts, your objection answers and your tone, so the 2am visitor gets the same pitch as your best closer. That is what <a href="https://conversationalaibot.com/" target="_blank" rel="noopener">conversationalaibot.com</a> exists for.</p></li></ul>
+  <div class="row" style="margin-top:28px"><a href="/lets-talk/" class="btn btn-d">Talk about a sales makeover</a><a href="/sales-tools/" class="btn btn-l">Free sales tools</a></div>
+</div></section>
+
+<section class="sec" id="grow" style="background:var(--mint)"><div class="wrap duo top">
+  <div><h2>What does your business look like when it&rsquo;s found?</h2>
+  <p style="font-size:18.5px">Six months from now. Someone in your town types the thing you do into Google, or asks their phone, or asks ChatGPT, and your name comes up with the reviews and the photos and a number that gets answered. The calendar fills with the jobs you want, not the ones you take. That&rsquo;s the ordinary aim of doing the boring things well, in the right order, with someone who&rsquo;s done it before.</p>
+  <p>I&rsquo;ve been the sales manager watching leads die in a voicemail box. I&rsquo;ve been the business owner burned by an agency. And I&rsquo;ve been the guy whose own company holds three listings on one Google page and gets named by AI for national searches, because I tested every method on my own money first. That work lives at <a href="https://eyetoad.com/" target="_blank" rel="noopener nofollow">Eye To Ad Media</a>, my Denver SEO agency.</p>
+  <p class="ask">The only question is how many months you spend being the second name.</p></div>
+  <div class="slab tool"><h3>What waiting costs</h3>
+    <label for="hw-val">What one new customer is worth ($)</label><input id="hw-val" type="number" value="1500" min="0" step="100">
+    <label for="hw-n">Customers a month going to whoever ranks first</label><input id="hw-n" type="number" value="5" min="0" step="1">
+    <label for="hw-m">Months you&rsquo;ve been meaning to fix this</label><input id="hw-m" type="number" value="3" min="0" step="1">
+    <p class="hwc" id="hw-count">$0</p><p id="hw-note" style="font-weight:600;margin:0"></p><p class="fine">Arithmetic on your inputs, not a forecast. The number climbs while you read. That&rsquo;s the point.</p></div>
+</div></section>
+
+<section class="sec qa" id="faq"><div class="wrap in"><div><h2>What people ask about price</h2><p class="more"><a href="/web-designer/">Web designer</a> <a href="/marketing-tools/">Free marketing tools</a> <a href="/sales-tools/">Free sales tools</a> <a href="/arcade/">The arcade</a></p></div><div>
+<details><summary>How much does a custom website cost?</summary><p>Custom hand-coded websites start at $99 per month on the subscribe-to-own program: you subscribe, and after 2 to 4 years you have the option to buy the site at its fair market value. Rates move with size, complexity and how much optimization work is built in. You can also buy a site outright, and full custom builds run $30,000 to $100,000 depending on scope. SEO and AI optimization programs are quoted to your budget, company and goals rather than sold from a fixed menu.</p></details>
+<details><summary>What if I only need something small?</summary><p>Then don&rsquo;t overbuy. A DIY builder from $5.99 a month or WordPress hosting at <a href="https://buyweburl.com/" rel="noopener">buyweburl.com</a> can get you live this week. I&rsquo;ll tell you that before I quote anything.</p></details>
+<details><summary>Can a website quote jobs automatically?</summary><p>Yes. I have built instant quoting engines for bath remodels, shower kits and website builds. The visitor answers a handful of questions, sees a real number or range on the spot, and you receive the full breakdown with their contact details. There is a working one at the top of this page.</p></details>
+<details><summary>Do I have to have a hand-coded site, or can you work in WordPress?</summary><p>Your call entirely. Hand-coding is what I specialize in and what I will recommend when the goal is speed, search and doing something nobody else in your industry has. But if you already run WordPress, Wix, Shopify or Webflow and your team knows it, I will happily build and optimize inside it rather than force a migration you did not ask for. The platform matters far less than whether the thing is built to convert.</p></details>
+<details><summary>Can you build an AI chatbot trained on my business?</summary><p>Yes. Not a generic widget, but a chatbot briefed on your brand, your services, your pricing rules, your objection answers and your sense of humor, so it sounds like your best salesperson rather than a help desk. It can qualify a visitor, answer real questions and hand a warm lead straight to you.</p></details>
+<details><summary>What does a fractional CMO actually do?</summary><p>A <a href="/fractional-cmo/">fractional CMO</a> is a senior marketing leader you share instead of hire. I set the strategy, build the systems that generate leads, train the people who answer the phone, and stay accountable for the number, at a fraction of the cost of a full-time chief marketing officer, and without the recruiting risk.</p></details>
+<details><summary>Do you guarantee first page rankings?</summary><p>No, and you should walk away from anyone who does. Google&rsquo;s own guidance says nobody can guarantee a number one ranking. What I promise instead is that I put your business first, work on it as if it were my own company, give you the technology and marketing skill I have, and genuinely try to grow the company.</p></details>
+<details><summary>Do you only work with Colorado companies?</summary><p>No. I am headquartered in Denver, Colorado, and grow businesses worldwide, including companies across the US and in Belize, Costa Rica, the Dominican Republic and Hawaii, in English and Spanish.</p></details>
+<details><summary>What makes you different from a marketing agency?</summary><p>I run real companies outside of marketing (a bath remodeling business, a portfolio of keyword domains, a virtual reality mall) and I test every tactic on those before a client is ever billed for it. I have also been burned by agencies myself and made my own expensive mistakes, which is why I will tell you when something is not worth doing.</p></details>
+</div></div></section>
+
+<section class="end" id="storm" style="background:linear-gradient(#8d7fc7,#ffb3a0)"><div class="wrap in"><div><h2>You&rsquo;re going to pay for a website either way.</h2><p>The only real question is whether it is built to bring you customers, or built to sit there looking fine. If you are ready to find out which one you have, I will tell you honestly, even if the answer is that you do not need me.</p><div class="row"><a href="/lets-talk/" class="btn btn-p">Start the conversation</a><a href="tel:+18004818638" class="btn btn-l">Call 1-800-481-8638</a></div></div>
+<svg viewBox="0 0 260 300" width="240" height="277" role="img" aria-label="A clay storm cloud with a lightning bolt"><path d="M50 170C2 168-2 108 42 102 40 56 100 40 122 76c24-38 92-26 90 24 50-2 56 68 6 70z" fill="#40195a"/><path d="M50 170C20 168 8 144 14 126c30 30 200 26 232 4 0 26-14 40-28 40z" fill="#2a1038"/><path d="M138 142l-46 84h34l-18 70 70-94h-36l26-60z" fill="#ffc832"/><path d="M138 142l-46 84h34l5-14h-20l40-70z" fill="#fff0a8"/></svg></div></section>
+</main>
+
+<footer>
+<img class="fsky" src="/images/mars/sunset-1920.webp" srcset="/images/mars/sunset-960.webp 960w, /images/mars/sunset-1920.webp 1920w" sizes="100vw" width="1920" height="760" alt="A blue sunset over the clay labyrinth on Mars" loading="lazy" decoding="async">
+<div class="wrap fbody">
+  <div class="fgrid">
+    <div class="fcol">
+      <p style="margin:0 0 8px"><a class="ftel" href="tel:+18004818638">1-800-481-8638</a></p>
+      <p style="margin:0"><a href="/lets-talk/" data-mail="text" rel="nofollow">Email me</a><br>1001 Bannock St #660<br>Denver, CO 80204</p>
+      <a class="fbbb" href="https://www.bbb.org/us/co/denver/profile/advertising-agencies/search-converts-llc-1296-90228702/#sealclick" target="_blank" rel="nofollow noopener"><img src="https://seal-alaskaoregonwesternwashington.bbb.org/seals/blue-seal-200-65-bbb-90228702.png" alt="Search Converts LLC BBB Business Review" width="200" height="65" loading="lazy"></a>
+    </div>
+    <div class="fcol"><h4>Hire me</h4><ul><li><a href="/video-game-developer/">Video game developer</a></li><li><a href="/web-designer/">Web designer</a></li><li><a href="/what-i-build/">AI &amp; automation</a></li><li><a href="/fractional-cmo/">Fractional CMO</a></li><li><a href="/seo-expert/">SEO expert</a></li><li><a href="/conversion-optimization/">Conversion optimization</a></li><li><a href="/build-my-package/">Price a project</a></li></ul></div>
+    <div class="fcol"><h4>Play and poke around</h4><ul><li><a href="/labyrinth/">Find Zach: the VR labyrinth</a></li><li><a href="/arcade/">The arcade</a></li><li><a href="/films/">Films &amp; music</a></li><li><a href="/marketing-tools/">Marketing tools</a></li><li><a href="/sales-tools/">Sales tools</a></li><li><a href="/projects/">Projects</a></li><li><a href="/my-story/">My story</a></li><li><a href="/sitemap/">Sitemap</a></li></ul></div>
+    <div class="fcol"><h4>Find me elsewhere</h4><ul><li><a href="https://allofus.one/?v=makers" target="_blank" rel="noopener">allofus.one</a></li><li><a href="https://playlapplanet.com/" target="_blank" rel="noopener">Lap Planet</a></li><li><a href="https://worldvrmall.com/" target="_blank" rel="noopener">World VR Mall</a></li><li><a href="https://www.madwackd.ai/" target="_blank" rel="noopener">Madwackd Studio</a></li><li><a href="https://eyetoad.com/" target="_blank" rel="nofollow noopener">Eye To Ad Media</a></li><li><a href="https://searchconverts.com/" target="_blank" rel="nofollow noopener">Search Converts</a></li><li><a href="https://mysaleshelp.com/" target="_blank" rel="nofollow noopener">My Sales Help</a></li><li><a href="https://bestdomainsforbusiness.com/" target="_blank" rel="nofollow noopener">Domains for sale</a></li></ul></div>
+  </div>
+  <div class="fbot"><span>&copy; 2026 Zachary Tye Wennstedt. All rights reserved.</span><span>Hand-coded in Denver, Colorado, Earth.</span></div>
+  <p class="heart"><i aria-hidden="true"></i><a href="https://eyetoad.com/" target="_blank" rel="noopener">Need a website?</a></p>
+</div>
+</footer>
+<script>
+(function(){'use strict';var D=document,W=window;var RM=W.matchMedia&&W.matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* ---------- the fork ---------- */
+(function(){
+  var out=D.getElementById('forkOut');if(!out)return;
+  var doors=D.querySelectorAll('.dr');
+  var copy={
+    a:['You probably already own that one.','That is the honest part. It still costs you every month, hosting, your time, the jobs that quietly went to whoever showed up first in the answer. A website that is not found is worthless. A website that does not convert is a waste of your time and money. The other door is the same monthly line item doing a completely different job.'],
+    b:['Good. Now the uncomfortable question.','Everything behind it exists today and I have already built every piece of it: the trained chatbots, the agents, the instant quoting, the AI visibility work. The only thing standing between you and it is a conversation. What is the hold-up?']
+  };
+  for(var i=0;i<doors.length;i++)doors[i].addEventListener('click',function(){
+    var k=this.getAttribute('data-door');
+    for(var j=0;j<doors.length;j++){doors[j].classList.toggle('sel',doors[j]===this);doors[j].setAttribute('aria-pressed',doors[j]===this);}
+    out.innerHTML='<h3>'+copy[k][0]+'</h3><p>'+copy[k][1]+'</p>'+
+      '<p><a href="'+(k==='b'?'/lets-talk/':'#build')+'" class="btn '+(k==='b'?'btn-p':'btn-d')+'">'+
+      (k==='b'?'Nothing. Let&rsquo;s talk':'Show me the other door')+'</a></p>';
+  });
+})();
+
+/* ---------- quote engine ---------- */
+(function(){
+  var num=D.getElementById('qNum');if(!num)return;
+  var st={type:0,ai:0,seo:0},wt=1,lb={type:'Brochure site, up to 5 pages',ai:'No AI layer',seo:'Not yet, build first'};
+  var groups=D.querySelectorAll('#quote .opts');
+  for(var i=0;i<groups.length;i++)(function(g){
+    var key=g.getAttribute('data-q'),bs=g.querySelectorAll('.opt');
+    for(var j=0;j<bs.length;j++)bs[j].addEventListener('click',function(){
+      for(var k=0;k<bs.length;k++)bs[k].classList.toggle('on',bs[k]===this);
+      st[key]=parseFloat(this.getAttribute('data-v'));
+      if(key==='type')wt=parseFloat(this.getAttribute('data-w'));
+      lb[key]=this.getAttribute('data-l');
+      calc();
+    });
+  })(groups[i]);
+  function money(n){return '$'+Math.round(n).toLocaleString('en-US');}
+  function calc(){
+    var mo=99+st.type+st.ai+st.seo;
+    mo=Math.round(mo/1)*1;
+    num.innerHTML='from '+money(mo)+'<span> /mo</span>';
+    var wks=['2 to 4 weeks','3 to 6 weeks','5 to 9 weeks','8 to 14 weeks'][wt-1];
+    D.getElementById('qM').textContent=num.textContent;D.getElementById('qL1').textContent=lb.type;
+    D.getElementById('qL2').textContent=lb.ai;
+    D.getElementById('qL3').textContent=lb.seo;
+    D.getElementById('qL4').innerHTML=wks;
+    D.getElementById('qSub').innerHTML = wt===4
+      ? 'Custom platform work gets scoped and quoted properly, never guessed. Treat this as the neighborhood.'
+      : (st.seo>0
+         ? 'Site on subscribe-to-own, with the option to buy after 2 to 4 years, plus the ongoing optimization work.'
+         : 'Subscribe-to-own, with the option to buy at fair market value after 2 to 4 years. Buying outright is an option too.');
+  }
+  calc();
+})();
+
+/* ---------- value model ---------- */
+(function(){
+  var v1=D.getElementById('v1');if(!v1)return;
+  var v2=D.getElementById('v2'),v3=D.getElementById('v3'),v4=D.getElementById('v4');
+  function m(n){return '$'+Math.round(n).toLocaleString('en-US');}
+  function go(){
+    var cust=+v1.value,tick=+v2.value,yrs=+v3.value,rep=+v4.value;
+    var mrev=cust*tick;
+    var yrev=mrev*12;
+    var ltv=tick*rep*yrs;
+    var week=tick*52;
+    var wait=yrev/2;
+    D.getElementById('v1l').textContent=cust;
+    D.getElementById('v2l').textContent=m(tick);
+    D.getElementById('v3l').textContent=yrs;
+    D.getElementById('v4l').textContent=rep;
+    D.getElementById('r1').textContent=m(mrev);
+    D.getElementById('r2').textContent=m(yrev);
+    D.getElementById('r3').textContent=m(ltv);
+    D.getElementById('r4').textContent=m(week);
+    D.getElementById('r5').textContent=m(wait);
+  }
+  [v1,v2,v3,v4].forEach(function(s){s.addEventListener('input',go);});
+  go();
+})();
+
+/* ---------- package builder ---------- */
+(function(){
+  var bar=D.getElementById('pkBar');if(!bar)return;
+  var pick={},res=D.getElementById('pkRes');
+  var groups=D.querySelectorAll('#pack .opts');
+  for(var i=0;i<groups.length;i++)(function(g){
+    var key=g.getAttribute('data-p'),bs=g.querySelectorAll('.opt');
+    for(var j=0;j<bs.length;j++)bs[j].addEventListener('click',function(){
+      for(var k=0;k<bs.length;k++)bs[k].classList.toggle('on',bs[k]===this);
+      pick[key]={v:this.getAttribute('data-v'),l:this.getAttribute('data-l')};
+      step();
+    });
+  })(groups[i]);
+  function step(){
+    var n=Object.keys(pick).length;
+    bar.style.width=(n/4*100)+'%';
+    if(n===4)build();
+  }
+  function build(){
+    var name,desc,list=[];
+    var pain=pick.pain.v,who=pick.who.v,speed=pick.speed.v,biz=pick.biz.v;
+    if(pain==='site'||biz==='new'){
+      name='The Foundation Build';
+      desc='You need the thing itself before anything else is worth spending on. We build the site properly once, then turn on visibility.';
+      list=['Built on the platform that suits you, hand-coded by default','Schema and entity data built in from day one','Conversion path designed before a single pixel','Trained chatbot so nobody leaves unanswered','Search and map setup once the site is live'];
+    } else if(pain==='found'){
+      name='The Five Surface Program';
+      desc='The site exists, nobody sees it. This is visibility work across every surface a buyer actually uses now, not just Google blue links.';
+      list=['Technical and on-page rebuild for search','Google Business Profile and map pack work','AI Overview and generative engine optimization','Content shaped like the questions people ask','Monthly reporting on what actually moved'];
+    } else if(pain==='conv'){
+      name='The Conversion Overhaul';
+      desc='Traffic is not your problem. What happens after the click is. This is the highest-return work on this whole page.';
+      list=['Full audit of the path from first screen to phone call','Offer and proof rewritten, not just restyled','Friction removed from every form and every step','Trained chatbot to catch the ones who would bounce','Lead response speed fixed, because minutes matter'];
+    } else if(pain==='lead'){
+      name='The Lead System Rebuild';
+      desc='You are generating leads and losing them in the gap. That gap is a systems problem and it is fixable this month.';
+      list=['Instant routing so no lead sits unanswered','AI agents that qualify and follow up automatically','Sales scripts and objection answers built to your business','Chatbot trained on your actual pitch','Tracking so you can see where they really leak'];
+    } else {
+      name='The Fractional CMO Engagement';
+      desc='You do not need another vendor, you need someone senior owning the number. That is the whole job.';
+      list=['Strategy, budget and channel decisions owned by me','Build and management of every system above','Sales team architecture and training if you have reps','One person accountable instead of four agencies','Direct access to me, not an account coordinator'];
+    }
+    if(who==='agency')list.push('An honest read on whether your current agency is earning it');
+    if(who==='me'||who==='none')list.push('Built so it runs without you remembering to run it');
+    if(speed==='now')list.push('Fast-track scheduling, the first wins land early');
+    var price = (pain==='site'||biz==='new')
+      ? 'Websites start at $99 a month on subscribe-to-own, with the option to buy after 2 to 4 years, or buy outright. The optimization layer is quoted to your budget.'
+      : 'Programs are quoted to your budget, company and goals. I do not sell packages off a menu, because your business is not on one.';
+    D.getElementById('pkName').textContent=name;
+    D.getElementById('pkDesc').textContent=desc;
+    D.getElementById('pkPrice').innerHTML=price;
+    var ul=D.getElementById('pkList');ul.innerHTML='';
+    for(var i=0;i<list.length;i++){
+      var li=D.createElement('li');li.innerHTML=list[i];ul.appendChild(li);
+    }
+    var qs=encodeURIComponent(name)+'|'+encodeURIComponent(pick.biz.l)+'|'+encodeURIComponent(pick.pain.l)+'|'+encodeURIComponent(pick.who.l)+'|'+encodeURIComponent(pick.speed.l);
+    D.getElementById('pkGo').setAttribute('href','/lets-talk/?p='+qs);
+    try{sessionStorage.setItem('ztwPack',name+' :: '+pick.biz.l+' :: '+pick.pain.l+' :: '+pick.who.l+' :: '+pick.speed.l);}catch(e){}
+    res.classList.add('on');
+    if(!RM)res.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }
+})();
+
+/* the five moons */
+(function(){var c=D.getElementById('holoCv'),x=c.getContext('2d'),w=0,dpr=Math.min(W.devicePixelRatio||1,2),t=0,act=0,on=true,sf=D.querySelectorAll('.surf');
+var N=['Search','Maps','AI answers','Chatbots','Agents'],C=['#ffc832','#8be04e','#ff5fa8','#ff5a1f','#7a3fd6'];
+function size(){w=c.clientWidth;c.width=w*dpr;c.height=w*dpr;x.setTransform(dpr,0,0,dpr,0,0);}size();var rt;W.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){size();if(RM)draw();},150);});
+function pick(n){act=n;for(var i=0;i<5;i++){sf[i].classList.toggle('on',i===n);sf[i].setAttribute('aria-pressed',i===n);}if(RM)draw();}
+for(var i=0;i<5;i++)(function(n){sf[n].addEventListener('click',function(){pick(n);});})(i);
+function ball(px,py,r,col){x.fillStyle=col;x.beginPath();x.arc(px,py,r,0,7);x.fill();x.save();x.clip();x.fillStyle='rgba(42,16,56,.2)';x.beginPath();x.arc(px,py,r,0,7);x.arc(px-r*.18,py-r*.26,r,0,7,true);x.fill('evenodd');x.fillStyle='rgba(255,255,255,.4)';x.beginPath();x.ellipse(px-r*.36,py-r*.48,r*.26,r*.15,-.6,0,7);x.fill();x.restore();}
+function draw(){x.clearRect(0,0,w,w);var m=w/2,k=w/520,st=Math.floor(t*12)/12;x.lineWidth=5*k;x.setLineDash([2,14*k]);x.lineCap='round';
+var P=[];for(var i=0;i<5;i++){var a=st*(.2+i*.012)+i*1.257,R=(i%2?212:172)*k;P.push([m+Math.cos(a)*R,m+Math.sin(a)*R*.92,i]);}
+x.strokeStyle='#7fa9e8';[172,212].forEach(function(R){x.beginPath();x.ellipse(m,m,R*k,R*k*.92,0,0,7);x.stroke();});x.setLineDash([]);
+ball(m,m,78*k,'#2f6bff');x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';x.font=(46*k)+'px "Bagel Fat One",sans-serif';x.fillText('You',m,m+2*k);
+P.forEach(function(p){var s=p[2]===act;ball(p[0],p[1],(s?41:27)*k,C[p[2]]);x.font=(s?22:17)*k+'px "Bagel Fat One",sans-serif';x.fillStyle='#2a1038';var tx=Math.max(52*k,Math.min(w-52*k,p[0])),ty=p[1]+(s?57:41)*k;if(ty>w-12*k)ty=p[1]-(s?56:40)*k;x.fillText(N[p[2]],tx,ty);});}
+if(W.IntersectionObserver)new IntersectionObserver(function(e){var o=on;on=e[0].isIntersecting;if(on&&!o&&!RM)requestAnimationFrame(loop);}).observe(c);
+var l=0;function loop(ts){if(!on)return;var d=Math.min(.05,(ts-l)/1000);l=ts;t+=d;draw();requestAnimationFrame(loop);}
+draw();if(D.fonts&&D.fonts.ready)D.fonts.ready.then(draw);if(!RM)requestAnimationFrame(loop);})();
+})();
+(function(){var $=function(i){return document.getElementById(i);};if(!$('hw-val'))return;function f(n){return '$'+Math.round(n).toLocaleString('en-US');}var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,t0=Date.now();
+function paint(){var v=+$('hw-val').value||0,n=+$('hw-n').value||0,m=+$('hw-m').value||0;var per=v*n,gone=per*m+(RM?0:per*((Date.now()-t0)/1000)/(30*24*3600));$('hw-count').textContent=f(gone);$('hw-note').textContent='About '+f(per)+' a month at your numbers, or '+f(per*12)+' a year.';}
+['hw-val','hw-n','hw-m'].forEach(function(i){$(i).addEventListener('input',paint);});paint();if(!RM)setInterval(paint,1000);})();
+</script>
+<script src="/js/ztw.js?v=4" defer></script>
+<script src="/js/clayton.js?v=2" defer></script>
+</body>
+</html>

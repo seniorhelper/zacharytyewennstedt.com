@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Find Zach: Free VR Maze Game on Mars, No Controllers | Zach Wennstedt</title>
+<meta name="description" content="Play Find Zach, a free VR labyrinth on Mars. Four levels, real optical illusions, seated hands-only play in the Meta Quest browser. Phones and laptops too.">
+<meta name="author" content="Zachary Tye Wennstedt">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<link rel="canonical" href="https://zacharytyewennstedt.com/labyrinth/">
+<meta property="og:site_name" content="Zachary Tye Wennstedt">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Find Zach: Free VR Maze Game on Mars, No Controllers | Zach Wennstedt">
+<meta property="og:description" content="Play Find Zach, a free VR labyrinth on Mars. Four levels, real optical illusions, seated hands-only play in the Meta Quest browser. Phones and laptops too.">
+<meta property="og:url" content="https://zacharytyewennstedt.com/labyrinth/">
+<meta property="og:image" content="https://zacharytyewennstedt.com/images/mars/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Find Zach: Free VR Maze Game on Mars, No Controllers | Zach Wennstedt">
+<meta name="twitter:description" content="Play Find Zach, a free VR labyrinth on Mars. Four levels, real optical illusions, seated hands-only play in the Meta Quest browser. Phones and laptops too.">
+<meta name="twitter:image" content="https://zacharytyewennstedt.com/images/mars/og.jpg">
+<meta name="geo.region" content="US-CO">
+<meta name="geo.placename" content="Denver, Colorado">
+<meta name="theme-color" content="#fff5f1">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
+<link rel="apple-touch-icon" href="/images/favicon-180.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bagel-fat-one.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/onest.woff2" crossorigin>
+<link rel="stylesheet" href="/css/ztw.css?v=3">
+<style>
+.ph{padding:clamp(28px,4.6vw,70px) 0 clamp(40px,5.4vw,80px);position:relative;overflow:hidden}
+.ph h1{font-size:clamp(39px,5.3vw,78px);line-height:1;margin-bottom:.32em}
+.one{font-size:clamp(18px,1.65vw,22px);font-weight:600;line-height:1.42;max-width:29em;margin:0 0 22px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,4.4vw,66px);align-items:center}
+.duo.top{align-items:start}.w57{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.w75{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.duo>img{margin-left:auto;margin-right:auto}
+.ph h1 a,.sec h2 a{color:inherit}
+.torn{position:relative}
+.torn::before{content:"";position:absolute;left:0;right:0;top:-37px;height:38px;background:inherit;clip-path:polygon(0 100%,0 40%,6% 0,15% 52%,24% 18%,37% 70%,49% 22%,58% 60%,70% 8%,81% 58%,91% 20%,100% 50%,100% 100%);z-index:1}
+.answer{max-width:46em;font-size:18px}
+.said{font-family:var(--fd);font-size:clamp(26px,3vw,42px);line-height:1.12;margin:0 0 .4em;text-wrap:balance}
+.nw{white-space:nowrap}
+.ask{font-size:19px;font-weight:700;margin:22px 0 0;max-width:30em}
+.more{margin:26px 0 0;font-weight:600}.more a{margin-right:20px;display:inline-block;line-height:1.35;margin-bottom:9px}
+.fine{font-size:15.5px;color:var(--tm);margin:12px 0 0}
+.ticks{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+.ticks li,.nope li{padding-left:36px;position:relative}
+.ticks li::before,.nope li::before{content:"";position:absolute;left:0;top:3px;width:23px;height:21px;border-radius:9px 7px 10px 8px;background:var(--slime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%232a1038' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/19px no-repeat;box-shadow:inset 0 -2px 0 rgba(42,16,56,.18)}
+.nope{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
+.nope li::before{background:#ff9a86 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7L7 17' fill='none' stroke='%232a1038' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.slab{background:#fff;border-radius:34px 28px 38px 26px;padding:clamp(20px,2.7vw,36px)}
+.slab>:last-child{margin-bottom:0}
+.tool label,.lb{display:block;font-weight:700;font-size:16px;margin:14px 0 6px;color:var(--tx)}
+.tool input[type=number],.tool input[type=text],.tool input[type=tel],.tool input[type=email],.tool select,.tool textarea{width:100%;font:500 16px/1.4 var(--ff);padding:13px 14px;border:2px solid #b89cc2;border-radius:16px 14px 17px 13px;background:#fff;color:var(--tx);min-height:50px}
+.tool textarea{min-height:92px;resize:vertical}
+.tool input[type=range]{width:100%;accent-color:var(--grape);height:32px;margin:0}
+.tool :is(input,select,textarea):focus{outline:3px solid #b9d3ff;border-color:var(--dusk)}
+.out{margin-top:18px;background:var(--mint);border-radius:22px 17px 24px 16px;padding:18px 20px;line-height:1.55;font-size:17px}
+.out>div+div{margin-top:9px}
+.nudge{margin:14px 0 0;font-size:16px;color:var(--tm)}.nudge a{font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:9px}
+.opt{font:700 16.5px/1.2 var(--ff);color:var(--plum);background:#f3e6f3;border:0;padding:12px 16px 14px;border-radius:16px 13px 17px 12px;cursor:pointer;box-shadow:inset 0 -3px 0 rgba(42,16,56,.12)}
+.opt:hover{background:#e6d2ee}.opt.on,.opt[aria-pressed=true]{background:var(--grape);color:#fff}
+.qa{background:var(--chalk)}
+.qa .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:18px 50px}
+.qa details{border-bottom:3px dotted #dcbfd8;padding:4px 0}
+.qa summary{font-weight:700;font-size:19px;cursor:pointer;padding:14px 0;line-height:1.35}
+.qa details p{max-width:44em;color:var(--tm)}
+.end{padding:clamp(50px,6vw,88px) 0;position:relative}
+.end h2{max-width:15em}.end p{max-width:38em;font-size:18.5px}
+.end .in{display:grid;grid-template-columns:1fr auto;gap:20px 60px;align-items:center}
+.end .more a{color:var(--plum)}
+.end img{width:clamp(150px,20vw,270px);height:auto}
+@media(max-width:940px){.duo,.w57,.w75,.qa .in{grid-template-columns:minmax(0,1fr)}.qa .in{gap:0}}
+@media(max-width:600px){.end .in{grid-template-columns:1fr}.end img{width:170px}.ph h1{font-size:clamp(37px,10.6vw,52px)}.one{font-size:17.5px;margin-bottom:18px}}
+
+:root{--lava2:#ff9a6b}
+.lb-h{background:linear-gradient(160deg,#ffc06a,#ff8f6b 60%,#f27a9a)}.lb-h h1{font-size:clamp(38px,5vw,74px)}.hl{margin:16px 0 0;font-weight:600}
+.shot{display:block;border-radius:38px 30px 42px 28px;overflow:hidden;box-shadow:0 0 0 9px var(--plum),0 0 0 17px var(--sun);transform:rotate(1.4deg);transition:transform .2s}.shot:hover{transform:rotate(0) scale(1.01)}.shot img{width:100%}
+.lvs{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px}.lvs a{display:block;height:100%;color:var(--plum);text-decoration:none;border-radius:36px 28px 40px 26px;overflow:hidden;transition:transform .15s}.lvs li:nth-child(even) a{border-radius:26px 38px 28px 36px}.lvs a:hover{transform:translateY(-5px) rotate(-.4deg)}.lvs img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.lvs span{display:block;padding:20px 28px 28px;font-size:17.5px;line-height:1.5}.lvs b{font-family:var(--fd);font-weight:400;font-size:clamp(38px,4.4vw,62px);line-height:1;display:block}.lvs em{font-style:normal;font-weight:800;font-size:19px;display:block;margin:4px 0 8px}.lvs i{font-style:normal;font-weight:800;display:block;margin-top:12px;text-decoration:underline;text-underline-offset:.2em}
+.l-easy a{background:var(--slime)}.l-medium a{background:var(--sun)}.l-hard a{background:#ff9a7a}.l-madness a{background:#9ec4ff}
+.moves{margin:28px 0 0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.moves div{grid-column:span 2;background:#fff;border-radius:30px 23px 34px 21px;padding:22px 26px 24px}.moves div:nth-child(n+4){grid-column:span 3}.moves div:nth-child(even){border-radius:21px 32px 23px 30px}.moves dt{font-family:var(--fd);font-size:clamp(25px,2.6vw,36px);line-height:1.05;margin-bottom:6px}.moves dd{margin:0;font-size:17.5px}
+.alt{margin-top:34px}.alt h3{font-size:30px;margin-bottom:.2em}.alt p{margin:0;font-size:18px}
+.haz{list-style:none;margin:30px 0 40px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px 40px}.haz li{color:#dccbe6}.haz b{display:block;font-family:var(--fd);font-weight:400;font-size:clamp(28px,3vw,42px);line-height:1.05;color:var(--sun)}.haz li:nth-child(3n+2) b{color:#ff9a7a}.haz li:nth-child(3n) b{color:var(--slime)}
+.wide img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:38px 30px 42px 28px}.wide{margin:0}
+.ill{list-style:none;margin:26px 0 0;padding:0}.ill li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 44px;align-items:baseline;padding:18px 0;border-top:3px dotted #bb9ccb}.ill h3{font-size:clamp(28px,3.4vw,48px);margin:0}.ill p{margin:0;font-size:18.5px;max-width:36em}.ill li:nth-child(1) h3{transform:rotate(180deg);transform-origin:center;width:max-content;max-width:100%}.ill li:nth-child(4) h3{font-size:clamp(22px,2.2vw,30px)}
+.lbr{width:100%;max-width:360px;height:auto}
+@media(max-width:940px){.lvs,.haz{grid-template-columns:1fr}.moves div,.moves div:nth-child(n+4){grid-column:1/-1}.haz{gap:16px}.ill li{grid-template-columns:1fr}.lbr{max-width:260px}.wide img{aspect-ratio:16/10}}
+@media(max-width:600px){.lb-h .shot{margin:8px 16px 14px}.lvs span{padding:18px 20px 24px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://zacharytyewennstedt.com/labyrinth/#page", "url": "https://zacharytyewennstedt.com/labyrinth/", "name": "Find Zach: The Mars Labyrinth", "description": "Play Find Zach, a free VR labyrinth on Mars. Four levels, real optical illusions, seated hands-only play in the Meta Quest browser. Phones and laptops too.", "isPartOf": {"@id": "https://zacharytyewennstedt.com/#website"}, "about": {"@id": "https://zacharytyewennstedt.com/#zach"}, "author": {"@id": "https://zacharytyewennstedt.com/#zach"}, "inLanguage": "en-US", "dateModified": "2026-12-20", "primaryImageOfPage": "https://zacharytyewennstedt.com/images/mars/og.jpg"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://zacharytyewennstedt.com/"}, {"@type": "ListItem", "position": 2, "name": "Find Zach: The Mars Labyrinth", "item": "https://zacharytyewennstedt.com/labyrinth/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a VR headset to play Find Zach?", "acceptedAnswer": {"@type": "Answer", "text": "No. The labyrinth opens in the browser on a phone, tablet or computer. In a headset it’s made for the Meta Quest browser, sitting down, with your bare hands."}}, {"@type": "Question", "name": "How do you move without controllers?", "acceptedAnswer": {"@type": "Answer", "text": "Pinch and hold either hand and you glide where you look. A quick pinch with the left hand turns you left, a quick pinch with the right hand turns you right. Pinch both hands for about a second to open the menu. If you’d rather not use your hands at all, turn on Look-only mode and stare at the green floor arrows until the ring fills."}}, {"@type": "Question", "name": "Can I play it leaning back in a recliner?", "acceptedAnswer": {"@type": "Answer", "text": "That’s the idea. When you enter VR, the game measures how far back your head is and levels the world to match. If you shift around, open the menu and press Recenter."}}, {"@type": "Question", "name": "Will it make me motion sick?", "acceptedAnswer": {"@type": "Answer", "text": "Everybody is different, so start with Easy. The game has a comfort tunnel that darkens the edges while you glide, 45-degree snap turns, three speeds and no rolling camera. All of it is in Settings. If you feel off, stop and take a break."}}, {"@type": "Question", "name": "Is it scary?", "acceptedAnswer": {"@type": "Answer", "text": "It’s cartoon-clay danger: no blood, no gore. You will fall in a hole, though. You die in a puff of clay dust and Clayton makes fun of you."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. No app store, no account, no ads. It loads in the browser."}}, {"@type": "Question", "name": "Can you build something like this for my business?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A game, a 3D showroom, a training world. Tell me the idea and you’ll get a real number after one conversation."}}], "@id": "https://zacharytyewennstedt.com/labyrinth/#faq"}, {"@type": "VideoGame", "@id": "https://zacharytyewennstedt.com/labyrinth/#game", "name": "Find Zach: The Mars Labyrinth", "url": "https://zacharytyewennstedt.com/labyrinth/", "description": "A free claymation VR maze game on Mars with four levels, seated hands-only controls and optical illusions. Plays in a VR headset browser, on phones and on computers.", "image": "https://zacharytyewennstedt.com/images/mars/og.jpg", "genre": ["Maze", "Puzzle", "Adventure"], "gamePlatform": ["Meta Quest Browser", "Web Browser"], "applicationCategory": "Game", "operatingSystem": "Any modern web browser", "playMode": "SinglePlayer", "inLanguage": "en-US", "isAccessibleForFree": true, "author": {"@id": "https://zacharytyewennstedt.com/#zach"}, "creator": {"@id": "https://zacharytyewennstedt.com/#zach"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WZ47BBZSY0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WZ47BBZSY0');</script>
+<script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="mbar">
+  <button id="mplay" type="button" aria-label="Play background music">&#9654;</button>
+  <canvas id="eq" aria-hidden="true"></canvas>
+  <div class="mvol">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.500 3A4.500 4.500 0 0 0 14 8v8a4.500 4.500 0 0 0 2.500-4z"/></svg>
+    <label for="mvol" style="position:absolute;left:-9999px">Volume</label>
+    <input type="range" id="mvol" min="0" max="100" value="70">
+  </div>
+  <div class="mnow"><b>Press play</b><span>It sets the mood</span></div>
+  <div id="ytp" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px"></div>
+</div>
+<header>
+  <div class="hdr">
+    <a class="brand" href="/" aria-label="Zachary Tye Wennstedt, home"><img src="/images/ztw-logo-760.webp" alt="Zachary Tye Wennstedt" width="760" height="277"></a>
+    <nav class="main" aria-label="Primary"><a href="/labyrinth/" aria-current="page">Find Zach VR</a><a href="/video-game-developer/">Game Developer</a><a href="/web-designer/">Web Designer</a><a href="/what-i-build/">AI &amp; Automation</a><a href="/fractional-cmo/">Fractional CMO</a><a href="/projects/">Projects</a><a href="tel:+18004818638" class="htel">1-800-481-8638</a><a href="/lets-talk/" class="cta">Let&rsquo;s talk</a></nav>
+    <a href="tel:+18004818638" class="htel-m">1-800-481-8638</a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div id="scrim"></div>
+<nav id="mnav" aria-label="Mobile">
+  <div class="mhd"><img src="/images/ztw-logo-760.webp" alt="Zachary Tye Wennstedt" width="760" height="277" loading="lazy"><button class="x" type="button" aria-label="Close menu">&times;</button></div>
+  <a href="/labyrinth/" aria-current="page">Find Zach: the VR labyrinth</a>
+  <a href="/video-game-developer/">Video game developer</a>
+  <a href="/arcade/">The arcade</a>
+  <a href="/web-designer/">Web designer</a>
+  <a href="/what-i-build/">AI &amp; automation</a>
+  <a href="/fractional-cmo/">Fractional CMO</a>
+  <a href="/seo-expert/">SEO expert</a>
+  <a href="/conversion-optimization/">Conversion optimization</a>
+  <a href="/marketing-tools/">Free marketing tools</a>
+  <a href="/sales-tools/">Free sales tools</a>
+  <a href="/build-my-package/">Price a project</a>
+  <a href="/projects/">Projects</a>
+  <a href="/films/">Films &amp; music</a>
+  <a href="/my-story/">My story</a>
+  <a href="/lets-talk/" class="cta">Let&rsquo;s talk</a>
+</nav>
+
+<main id="main">
+<section class="ph lb-h"><div class="wrap duo">
+  <div><h1>Find Zach. A VR labyrinth on Mars.</h1>
+  <p class="one">I&rsquo;m at the bottom of a well. Four levels stand between us. You can die trying.</p>
+  <div class="row"><a class="btn btn-p" href="/labyrinth/play/">Play now, it&rsquo;s free</a><a class="btn btn-l" href="#how">How to play</a></div>
+  <p class="hl">Headset, phone or laptop. No controllers, no app store.</p></div>
+  <a class="shot" href="/labyrinth/play/" aria-label="Play Find Zach now"><img src="/images/mars/maze-a.webp" alt="Inside the Find Zach labyrinth on Mars" width="1280" height="720" fetchpriority="high" decoding="async"></a>
+</div></section>
+
+<section class="sec torn" id="levels" style="background:var(--chalk)"><div class="wrap">
+  <h2>Pick how lost you want to be</h2>
+  <ol class="lvs"><li class="l-easy"><a href="/labyrinth/play/?level=easy"><img src="/images/mars/maze-b.webp" alt="A sunny clay corridor in the Crash Site level" width="1280" height="720" loading="lazy" decoding="async"><span><b>Easy</b><em>Crash Site</em>A small, sunny maze with friendly signs, a couple of pits and one opinionated boulder. Three clay hearts.<i>Play Easy</i></span></a></li><li class="l-medium"><a href="/labyrinth/play/?level=medium"><img src="/images/mars/maze-c.webp" alt="Lava and metal walls in the Lava Works level" width="1280" height="720" loading="lazy" decoding="async"><span><b>Medium</b><em>Lava Works</em>Lava walls, metal walls, crumbling floors, falling rocks, and spiked walls that would like a hug. Three hearts.<i>Play Medium</i></span></a></li><li class="l-hard"><a href="/labyrinth/play/?level=hard"><img src="/images/mars/maze-d.webp" alt="Impossible stairs in the Upside-Down Hall" width="1280" height="720" loading="lazy" decoding="async"><span><b>Hard</b><em>The Upside-Down Hall</em>Where the illusions live. Stairs on the ceiling. Falling trees. A hut that&rsquo;s bigger inside. Three hearts.<i>Play Hard</i></span></a></li><li class="l-madness"><a href="/labyrinth/play/?level=madness"><img src="/images/mars/maze-e.webp" alt="A blue dusk corridor in the Madness level" width="1280" height="720" loading="lazy" decoding="async"><span><b>Madness</b><em>Good luck</em>The biggest maze, under a blue Martian sunset. Walls move behind you. Some wells are fake. Signs with mustaches lie. One life.<i>Play Madness</i></span></a></li></ol>
+</div></section>
+
+<section class="sec" id="how" style="background:var(--slime)"><div class="wrap">
+  <h2>Sit down. Lean back. Pinch.</h2>
+  <p class="lede" style="color:#24340f;max-width:40em">In a Meta Quest headset you play it seated, with your bare hands. It levels itself to however far back your recliner goes.</p>
+  <dl class="moves">
+    <div><dt>Hold a pinch</dt><dd>Glide where you look. Either hand.</dd></div>
+    <div><dt>Quick pinch, left</dt><dd>Turn left. So you never twist in your chair.</dd></div>
+    <div><dt>Quick pinch, right</dt><dd>Turn right.</dd></div>
+    <div><dt>Both hands</dt><dd>Hold about a second for the menu and Recenter.</dd></div>
+    <div><dt>No hands at all</dt><dd>Look-only mode. Stare at a green arrow until its ring fills and you go there.</dd></div>
+  </dl>
+  <div class="duo top alt"><div><h3>On a laptop</h3><p>WASD or arrow keys to walk, drag to look, Q and E to turn, Esc to pause.</p></div><div><h3>On a phone</h3><p>Drag to look. Hold the GO button to walk. Portrait or sideways, both work.</p></div></div>
+  <p class="ask">First time? There&rsquo;s a 20-second boot camp before the maze. Then follow the green light in the sky and jump in the well.</p>
+</div></section>
+
+<section class="sec dark torn" id="danger"><div class="wrap">
+  <h2>Ways to not find me</h2>
+  <p class="lede" style="max-width:38em">Every one of them warns you first. A shadow, a crack, a creak. Then it&rsquo;s your fault.</p>
+  <ul class="haz"><li><b>Pits</b>Usually at the end of the wrong turn.</li><li><b>Crumbling floors</b>That tile was load-bearing. You were the load.</li><li><b>Falling rocks</b>Watch the shadow on the ground.</li><li><b>Falling trees</b>Yes, it makes a sound.</li><li><b>Spiked walls</b>They close. Then they open. Go then.</li><li><b>Lava bursts</b>The floor is lava. For real this time.</li></ul>
+  <figure class="wide"><img src="/images/mars/maze-f.webp" alt="A hazard inside the Mars labyrinth" width="1280" height="720" loading="lazy" decoding="async"></figure>
+</div></section>
+
+<section class="sec" id="illusions" style="background:linear-gradient(#e9dcff,#ffd9e4)"><div class="wrap">
+  <div class="duo top w57"><h2>Your eyes are going to file a complaint.</h2><p class="lede">Real illusions, built as real rooms you walk through. You&rsquo;ll meet them in Hard, and some of them again in Madness.</p></div>
+  <ul class="ill"><li><h3>The gravity hall</h3><p>Stairs on the floor, the walls and the ceiling. Walk through a glowing arch and a different surface becomes &ldquo;down.&rdquo;</p></li><li><h3>The endless staircase</h3><p>You can climb it all day. There is a way out. It isn&rsquo;t up.</p></li><li><h3>The tiny hut</h3><p>It holds more room than it has any right to.</p></li><li><h3>The shrinking corridor</h3><p>A perfectly normal hallway, until you reach the end and the door is very small. Or you&rsquo;re very big.</p></li><li><h3>The scattered blocks</h3><p>A mess of paint and clay that only makes sense from one exact spot. Find the spot, find the door.</p></li></ul>
+</div></section>
+
+<section class="sec" id="comfort" style="background:var(--ice)"><div class="wrap duo top">
+  <div><h2>Comfort and safety</h2><p class="lede">It&rsquo;s a game about falling in holes. Please don&rsquo;t do it in your living room.</p></div>
+  <ul class="ticks" style="font-size:18px"><li>Play it sitting down. You never need to stand up or walk.</li><li>A comfort tunnel darkens the edges while you move. You can turn it off.</li><li>Snap or smooth turning, and three walking speeds: Stroll, Normal and Brisk.</li><li>Clear the space around your chair, and keep the headset&rsquo;s own boundary on.</li><li>Follow your headset maker&rsquo;s age guidance for kids.</li><li>Take a break if you feel dizzy. I&rsquo;ll still be in the well.</li></ul>
+</div></section>
+
+<section class="sec torn" id="hire" style="background:var(--sun)"><div class="wrap duo w57">
+  <img src="/images/mars/recliner.webp" alt="Clay Zach waving from a purple recliner on a tiny red planet while Clayton the alien floats by" width="700" height="952" class="lbr" loading="lazy" decoding="async">
+  <div><h2>Want a game like this for your business?</h2><p style="font-size:19px">I designed it, coded it and put it online with no game engine and no app store. Yours could be a branded game, a 3D showroom, or a training world people actually finish.</p><div class="row"><a class="btn btn-d" href="/video-game-developer/#talk">Tell me your game idea</a><a class="btn btn-l" href="tel:+18004818638">Call 1-800-481-8638</a></div></div>
+</div></section>
+
+<section class="sec" style="background:var(--chalk);padding-bottom:0"><div class="wrap"><p class="answer" id="answer" style="max-width:52em;margin:0"><b>The short version:</b> Find Zach: The Mars Labyrinth is a free browser VR maze game by Zach Wennstedt, an indie game developer in Denver. It has four levels (Easy, Medium, Hard and Madness), seated hands-only and eyes-only controls made for the Meta Quest browser, and it also plays on phones and computers.</p></div></section>
+
+<section class="sec qa" id="faq"><div class="wrap in"><div><h2>Before you go in</h2><p class="more"><a href="/arcade/">The arcade</a> <a href="https://playlapplanet.com/" target="_blank" rel="noopener">Lap Planet</a> <a href="https://www.seatbreak.com/" target="_blank" rel="noopener">SeatBreak</a> <a href="/video-game-developer/">Hire a game developer</a></p></div><div>
+<details><summary>Do I need a VR headset to play Find Zach?</summary><p>No. The labyrinth opens in the browser on a phone, tablet or computer. In a headset it&rsquo;s made for the Meta Quest browser, sitting down, with your bare hands.</p></details>
+<details><summary>How do you move without controllers?</summary><p>Pinch and hold either hand and you glide where you look. A quick pinch with the left hand turns you left, a quick pinch with the right hand turns you right. Pinch both hands for about a second to open the menu. If you&rsquo;d rather not use your hands at all, turn on Look-only mode and stare at the green floor arrows until the ring fills.</p></details>
+<details><summary>Can I play it leaning back in a recliner?</summary><p>That&rsquo;s the idea. When you enter VR, the game measures how far back your head is and levels the world to match. If you shift around, open the menu and press Recenter.</p></details>
+<details><summary>Will it make me motion sick?</summary><p>Everybody is different, so start with Easy. The game has a comfort tunnel that darkens the edges while you glide, 45-degree snap turns, three speeds and no rolling camera. All of it is in Settings. If you feel off, stop and take a break.</p></details>
+<details><summary>Is it scary?</summary><p>It&rsquo;s cartoon-clay danger: no blood, no gore. You will fall in a hole, though. You die in a puff of clay dust and Clayton makes fun of you.</p></details>
+<details><summary>Is it free?</summary><p>Yes. No app store, no account, no ads. It loads in the browser.</p></details>
+<details><summary>Can you build something like this for my business?</summary><p>Yes. A game, a 3D showroom, a training world. <a href="/video-game-developer/#talk">Tell me the idea</a> and you&rsquo;ll get a real number after one conversation.</p></details>
+</div></div></section>
+
+<section class="end" style="background:var(--lava2)"><div class="wrap in"><div><h2>He&rsquo;s still down there.</h2><p>Bring snacks.</p><div class="row"><a class="btn btn-p" href="/labyrinth/play/">Start looking</a><a class="btn btn-l" href="/labyrinth/play/?level=madness">Go straight to Madness</a></div></div><img src="/images/mars/saucer-still.webp" alt="Clayton in his flying saucer" width="560" height="420" loading="lazy" decoding="async"></div></section>
+</main>
+
+<footer>
+<img class="fsky" src="/images/mars/sunset-1920.webp" srcset="/images/mars/sunset-960.webp 960w, /images/mars/sunset-1920.webp 1920w" sizes="100vw" width="1920" height="760" alt="A blue sunset over the clay labyrinth on Mars" loading="lazy" decoding="async">
+<div class="wrap fbody">
+  <div class="fgrid">
+    <div class="fcol">
+      <p style="margin:0 0 8px"><a class="ftel" href="tel:+18004818638">1-800-481-8638</a></p>
+      <p style="margin:0"><a href="/lets-talk/" data-mail="text" rel="nofollow">Email me</a><br>1001 Bannock St #660<br>Denver, CO 80204</p>
+      <a class="fbbb" href="https://www.bbb.org/us/co/denver/profile/advertising-agencies/search-converts-llc-1296-90228702/#sealclick" target="_blank" rel="nofollow noopener"><img src="https://seal-alaskaoregonwesternwashington.bbb.org/seals/blue-seal-200-65-bbb-90228702.png" alt="Search Converts LLC BBB Business Review" width="200" height="65" loading="lazy"></a>
+    </div>
+    <div class="fcol"><h4>Hire me</h4><ul><li><a href="/video-game-developer/">Video game developer</a></li><li><a href="/web-designer/">Web designer</a></li><li><a href="/what-i-build/">AI &amp; automation</a></li><li><a href="/fractional-cmo/">Fractional CMO</a></li><li><a href="/seo-expert/">SEO expert</a></li><li><a href="/conversion-optimization/">Conversion optimization</a></li><li><a href="/build-my-package/">Price a project</a></li></ul></div>
+    <div class="fcol"><h4>Play and poke around</h4><ul><li><a href="/labyrinth/">Find Zach: the VR labyrinth</a></li><li><a href="/arcade/">The arcade</a></li><li><a href="/films/">Films &amp; music</a></li><li><a href="/marketing-tools/">Marketing tools</a></li><li><a href="/sales-tools/">Sales tools</a></li><li><a href="/projects/">Projects</a></li><li><a href="/my-story/">My story</a></li><li><a href="/sitemap/">Sitemap</a></li></ul></div>
+    <div class="fcol"><h4>Find me elsewhere</h4><ul><li><a href="https://allofus.one/?v=makers" target="_blank" rel="noopener">allofus.one</a></li><li><a href="https://playlapplanet.com/" target="_blank" rel="noopener">Lap Planet</a></li><li><a href="https://worldvrmall.com/" target="_blank" rel="noopener">World VR Mall</a></li><li><a href="https://www.madwackd.ai/" target="_blank" rel="noopener">Madwackd Studio</a></li><li><a href="https://eyetoad.com/" target="_blank" rel="nofollow noopener">Eye To Ad Media</a></li><li><a href="https://searchconverts.com/" target="_blank" rel="nofollow noopener">Search Converts</a></li><li><a href="https://mysaleshelp.com/" target="_blank" rel="nofollow noopener">My Sales Help</a></li><li><a href="https://bestdomainsforbusiness.com/" target="_blank" rel="nofollow noopener">Domains for sale</a></li></ul></div>
+  </div>
+  <div class="fbot"><span>&copy; 2026 Zachary Tye Wennstedt. All rights reserved.</span><span>Hand-coded in Denver, Colorado, Earth.</span></div>
+  <p class="heart"><i aria-hidden="true"></i><a href="https://eyetoad.com/" target="_blank" rel="noopener">Need a website?</a></p>
+</div>
+</footer>
+<script src="/js/ztw.js?v=4" defer></script>
+<script src="/js/clayton.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Find Zach: The Mars Labyrinth</title>
+<meta name="description" content="A claymation maze on Mars. Find Zach. Try not to die. Plays in a VR headset with no controllers, or right here on a phone or laptop.">
+<meta property="og:title" content="Find Zach: The Mars Labyrinth">
+<meta property="og:description" content="A claymation maze on Mars. Find Zach. Try not to die. Free in your browser or VR headset.">
+<meta property="og:image" content="https://zacharytyewennstedt.com/images/mars/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://zacharytyewennstedt.com/labyrinth/">
+<meta name="theme-color" content="#F7A8B8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238BE04E'/%3E%3Cpath d='M9 9h14L10 23h13' fill='none' stroke='%232A1038' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/bagel-fat-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/labyrinth/play/play.css">
+<script type="importmap">{"imports":{"three":"/vendor/three/three.module.min.js","three/addons/":"/vendor/three/"}}</script>
+</head>
+<body>
+<canvas id="view" aria-label="Find Zach, a 3D maze game"></canvas>
+<div id="hud" hidden><div id="hearts" role="img"></div><div id="zs"></div><div id="time"></div></div>
+<div id="corner"><button type="button" id="pause" hidden aria-label="Pause">II</button><button type="button" id="mute" aria-label="Mute sound" aria-pressed="false">Sound on</button><a id="exit" href="/labyrinth/">Exit</a></div>
+<div id="reticle" hidden></div>
+<div id="toast" role="status" hidden></div>
+<div id="touch" hidden><button type="button" id="tl" aria-label="Turn left">&#8630;</button><button type="button" id="go">GO</button><button type="button" id="tr" aria-label="Turn right">&#8631;</button></div>
+<div id="menu" hidden><div id="menubox"></div></div>
+<div id="load"><canvas data-l="FIND ZACH" data-s="96" data-c="#E8502E"></canvas><p id="loadmsg">Rolling out the clay...</p><div id="bar"><i></i></div></div>
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center;background:#FFC48A;z-index:99">This maze needs JavaScript to exist. <a href="/labyrinth/">Back out slowly</a></p></noscript>
+<script type="module" src="/labyrinth/play/js/main.js"></script>
+</body>
+</html>

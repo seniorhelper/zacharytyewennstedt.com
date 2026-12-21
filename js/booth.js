@@ -334,7 +334,7 @@ function drawSticker(s){
     x.font=(SZ*0.085)+'px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
     x.textAlign='center';x.textBaseline='middle';x.fillText(s.v,0,0);
   }else{
-    x.font='800 '+(SZ*0.036)+'px "Unbounded","Space Grotesk",sans-serif';
+    x.font='400 '+(SZ*0.036)+'px "Bagel Fat One","Onest",sans-serif';
     x.textAlign='center';x.textBaseline='middle';
     var w=x.measureText(s.v).width+SZ*0.05,h=SZ*0.078;
     x.fillStyle=s.c;
@@ -359,10 +359,10 @@ function render(){
   /* caption bar */
   x.fillStyle='rgba(8,6,22,.72)';x.fillRect(0,SZ-SZ*0.072,SZ,SZ*0.072);
   x.fillStyle='#fff';x.textAlign='left';x.textBaseline='middle';
-  x.font='700 '+(SZ*0.026)+'px "Space Grotesk",sans-serif';
+  x.font='700 '+(SZ*0.026)+'px "Onest",sans-serif';
   x.fillText(sc.n,SZ*0.035,SZ-SZ*0.036);
   x.textAlign='right';x.fillStyle='#b8b3dd';
-  x.font='600 '+(SZ*0.022)+'px "Space Grotesk",sans-serif';
+  x.font='600 '+(SZ*0.022)+'px "Onest",sans-serif';
   x.fillText('zacharytyewennstedt.com',SZ-SZ*0.035,SZ-SZ*0.036);
 }
 W.__boothRender=render;
