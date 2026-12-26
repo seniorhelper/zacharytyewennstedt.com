@@ -10,6 +10,9 @@ export const LEVELS = {
   tutorial: {
     name: 'Boot camp', theme: 'noon', seed: 1, rows: ['AAA', '..A', '..A'], braid: 0, start: [0, 0, 1], goal: [2, 2], zones: () => 'clay', hearts: 3, onPath: [], pits: 0, tokens: 0, checkEvery: 0, signs: 0,
   },
+  gallery: {
+    name: 'The Gallery', theme: 'rose', seed: 77, gallery: true, rows: row('AAAAA', 6), braid: 0, start: [2, 5, 0], goal: [2, 0], rooms: [[0, 0, 5, 6]], zones: () => 'clay', hearts: 3, onPath: [], pits: 0, tokens: 0, checkEvery: 0, signs: 0, light: 'Every picture is something Zach built. Step on a pad to open it.',
+  },
   easy: {
     name: 'Crash Site', blurb: 'Small, sunny and only slightly lethal.', theme: 'noon', seed: 351, rows: row('AAAAAAA', 7), braid: 0.35, start: [3, 6, 0], well: [3, 0], hearts: 3,
     rooms: [[2, 0, 3, 2]], zones: (x, z) => (z < 2 ? 'water' : x > 4 && z > 3 ? 'cactus' : x < 2 && z > 2 ? 'cactus' : 'clay'),

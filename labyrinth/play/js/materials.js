@@ -1,12 +1,15 @@
 // One clay shader family lights everything: sun with baked shadow heights, sky bounce, lava glow, fingerprints.
 import * as THREE from 'three';
 import { hex, clamp } from './util.js';
-import { clayTexture, noiseTexture, envTexture, solidTexture } from './textures.js';
+import { clayTexture, noiseTexture, envTexture, solidTexture, detailTexture } from './textures.js';
 
-export const shared = { uTime: { value: 0 }, uTwos: { value: 0 }, uClay: { value: null }, uNoise: { value: null } };
+export const shared = { uTime: { value: 0 }, uTwos: { value: 0 }, uClay: { value: null }, uNoise: { value: null }, uRock: { value: null }, uSand: { value: null } };
 let blank = null;
 export function initTextures() {
   shared.uClay.value = clayTexture(); shared.uNoise.value = noiseTexture(); blank = solidTexture(0, 255, 0, 0);
+  // stone and sand detail: flat stand-ins until the real maps arrive
+  shared.uRock.value = solidTexture(128, 128, 150, 255); shared.uSand.value = solidTexture(128, 128, 140, 255);
+  detailTexture('/labyrinth/play/tex/rock.webp', t => { shared.uRock.value = t; }); detailTexture('/labyrinth/play/tex/sand.webp', t => { shared.uSand.value = t; });
 }
 
 const nrm = a => { const l = Math.hypot(...a); return a.map(x => x / l); };
@@ -67,7 +70,7 @@ void main(){
 }`;
 
 const FRAG = /* glsl */`
-uniform float uTime; uniform vec3 uSun,uSunC,uSkyC,uGndC,uFog; uniform float uFogK; uniform sampler2D uClay,uNoise,uLM,uEnv; uniform vec4 uLMx; uniform float uLMon; uniform float uExp;
+uniform float uTime; uniform vec3 uSun,uSunC,uSkyC,uGndC,uFog; uniform float uFogK; uniform sampler2D uClay,uNoise,uLM,uEnv,uRock,uSand; uniform vec4 uLMx; uniform float uLMon; uniform float uExp;
 uniform vec4 uTint; uniform float uBump; uniform float uAlpha;
 #ifdef K_MAP
 uniform sampler2D uMap;
@@ -111,6 +114,9 @@ void main(){
     float nl=max(dot(N,uSun),0.)*sh; vec3 H=normalize(V+uSun); float sp=pow(max(dot(N,H),0.),60.);
     col=alb*(e*1.75*mix(.6,1.,ao)+uSkyC*.12+uSunC*nl*.2)+e*fr*.6+uSunC*sp*sh*1.1;
     col*=.82+.3*br.g;
+    vec3 g0=normalize(vN); vec2 mp=mix(vL.xy,vL.zy,step(abs(g0.z),abs(g0.x))); float sc=texture2D(uRock,mp*vec2(.9,.12)).b; col*=.86+.3*sc;
+    float ru=texture2D(uNoise,mp*.23).r+texture2D(uRock,mp*.5).b*.35-clamp(vL.y*.16,0.,.3); float rm=smoothstep(.62,.86,ru);
+    col=mix(col,vec3(.36,.13,.055)*(uSkyC*.7+uSunC*(.25+nl*.6))*(.7+.6*sc),rm*.72);
   #elif defined(K_LAVA)
     vec2 q=vU*vec2(.5,.42)+vec2(0.,uTime*.055); vec4 n1=texture2D(uNoise,q); vec4 n2=texture2D(uNoise,q*2.3+vec2(n1.r*.22,uTime*.04));
     float crust=smoothstep(.42,.70,n1.r*.62+n2.b*.42); float edge=smoothstep(.0,.35,n2.b);
@@ -140,15 +146,28 @@ void main(){
     col=alb; 
   #else
     vec4 t4=texture2D(uClay,vU); vec3 tn=vec3(t4.x-.502,t4.y-.502,0.)*2.;
-    N=bump(N,tn,uBump);
+    float cav=0.;
+    #ifdef K_TERRA
+      float up=smoothstep(.42,.66,abs(N.y)); float xd=step(abs(N.z),abs(N.x)); vec2 wuv=mix(vL.xy,vL.zy,xd);
+      vec3 rk=texture2D(uRock,wuv*.31).rgb; vec3 sd=texture2D(uSand,vL.xz*.46).rgb; vec3 dt=mix(rk,sd,up); vec2 dn=(dt.xy-.5)*2.;
+      vec3 Tw=mix(mix(vec3(1.,0.,0.),vec3(0.,0.,1.),xd),vec3(1.,0.,0.),up); vec3 Bw=mix(vec3(0.,1.,0.),vec3(0.,0.,1.),up);
+      N=bump(N,tn,uBump*.5); N=normalize(N+(Tw*dn.x+Bw*dn.y)*mix(.6,.5,up));
+      float strata=texture2D(uNoise,vec2((vL.x+vL.z)*.045,vL.y*.62)).r;
+      alb*=mix(.72,1.26,dt.b); cav=smoothstep(.38,.10,dt.b)*(1.-up*.5); alb*=1.-cav*.4;
+      alb=mix(alb,alb*vec3(.78,.62,.72),smoothstep(.45,.75,strata)*(1.-up)*.6);
+      alb=mix(alb,alb*vec3(1.2,1.06,.84),smoothstep(.55,.2,strata)*(1.-up)*.32);
+      alb=mix(alb,alb*vec3(1.16,1.04,.9),(1.-up)*smoothstep(.75,.0,vL.y)*sd.b*.5);
+    #else
+      N=bump(N,tn,uBump);
+    #endif
     alb*=.80+.36*t4.z; alb=mix(alb,alb*alb*1.25+alb*.12,(1.-ao)*.55);
     float nl=dot(N,uSun); float wrap=smoothstep(-.22,1.,nl); wrap*=wrap*.35+.65; float lit=wrap*sh;
     vec3 hemi=mix(uGndC,uSkyC,N.y*.5+.5)*ao; float fr=pow(1.-max(dot(N,V),0.),3.);
-    vec3 H=normalize(V+uSun); float pr=mix(1.,.6+.8*t4.z,t4.a); float sp=pow(max(dot(N,H),0.),mix(10.,46.,gloss))*(.05+gloss*.55)*pr;
+    vec3 H=normalize(V+uSun); float pr=mix(1.,.6+.8*t4.z,t4.a); float sp=pow(max(dot(N,H),0.),mix(10.,46.,gloss))*(.05+gloss*.55)*pr*(1.-cav);
     col=alb*(hemi*1.05+uSunC*lit)+uSunC*sp*sh*(.4+lit)+alb*uSkyC*fr*.55+uSkyC*fr*.035;
     float lg=lm.b*(1.-.28*vL.y*step(0.,vL.y))*(.75+.25*max(0.,1.-N.y));
     col+=(alb+.05)*vec3(1.5,.42,.07)*max(lg,0.)*1.5;
-    col+=(alb+.04)*vec3(.06,.5,.62)*lm.a*.7;
+    col+=(alb*.7+.1)*vec3(.06,.5,.62)*lm.a*(.7+lm.a*1.5);
     col=mix(col,vC.rgb*uTint.rgb*1.6,glow);
   #endif
   #ifndef K_LAVA
@@ -158,7 +177,7 @@ void main(){
   #ifdef K_LAVA
     f*=.5;
   #endif
-  f*=1.-glow*.6; col=mix(col,uFog,f*.92);
+  f*=1.-glow*.6; col=mix(col,uFog+uSunC*.16*pow(max(dot(-V,uSun),0.),5.),f*.92);
   #endif
   col*=uExp; col=col/(1.+max(max(col.r,max(col.g,col.b))-.82,0.)*.62);
   gl_FragColor=vec4(col,alpha);
@@ -211,7 +230,7 @@ export function clayMaterial(U, o = {}) {
   const defines = {};
   if (o.kind === 'metal') defines.K_METAL = 1; if (o.kind === 'lava') defines.K_LAVA = 1; if (o.kind === 'ice') defines.K_ICE = 1;
   if (o.kind === 'water') defines.K_WATER = 1; if (o.kind === 'unlit') defines.K_UNLIT = 1;
-  if (o.map) defines.K_MAP = 1; if (o.cut) defines.K_CUT = 1; if (o.va) defines.K_VA = 1; if (o.wave) defines.K_WAVE = `vec4(${o.wave.map(x => x.toFixed(4)).join(',')})`;
+  if (o.terra) defines.K_TERRA = 1; if (o.map) defines.K_MAP = 1; if (o.cut) defines.K_CUT = 1; if (o.va) defines.K_VA = 1; if (o.wave) defines.K_WAVE = `vec4(${o.wave.map(x => x.toFixed(4)).join(',')})`;
   if (o.side === undefined) defines.K_FRONT = 1;
   const m = new THREE.ShaderMaterial({
     vertexShader: VERT, fragmentShader: FRAG, defines, side: o.side ?? THREE.FrontSide, transparent: !!o.transparent, depthWrite: o.depthWrite ?? !o.transparent, blending: o.add ? THREE.AdditiveBlending : THREE.NormalBlending,

@@ -114,6 +114,10 @@ export function envTexture(theme) {
   return data(out, W, H, { wrapS: THREE.RepeatWrapping, clamp: true });
 }
 
+// Photographed stone and sand, packed as normal.xy + tone. Loaded after the first frame so nothing waits on them.
+export function detailTexture(url, done) {
+  new THREE.TextureLoader().load(url, t => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.NoColorSpace; t.anisotropy = 4; t.userData.keep = true; t.needsUpdate = true; done(t); }, undefined, () => { /* the flat stand-in stays */ });
+}
 export function solidTexture(r, g, b, a) { return data(new Uint8Array([r, g, b, a]), 1, 1, { noMips: true }); }
 
 // ---------- lettering: the site's own fonts, sized by the height of a capital letter ----------

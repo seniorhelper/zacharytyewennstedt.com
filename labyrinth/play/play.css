@@ -29,7 +29,7 @@ button:focus-visible,a:focus-visible{outline:4px solid #fff;outline-offset:2px;b
 .btns button b{font:400 19px/1.15 "Bagel Fat One",Onest,sans-serif}.btns button span{font-size:13.5px;font-weight:600;color:#6A2A4E}
 .btns button:hover{background:var(--sun)}.btns button:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
 .btns .main{background:var(--green);grid-column:1/-1}.btns .wide{grid-column:1/-1}.btns .on{background:var(--pink)}
-.btns .easy{background:#FFD9A0}.btns .medium{background:#FFAE73}.btns .hard{background:#F2A0C4}.btns .madness{background:#9DB4FF}
+.btns .easy{background:#FFD9A0}.btns .medium{background:#FFAE73}.btns .hard{background:#F2A0C4}.btns .madness{background:#9DB4FF}.btns .gal{background:#B8F29A}
 .btns .main b{font-size:22px}
 #menu[data-kind=finale]{place-items:end center;background:none;padding-bottom:16px;pointer-events:none}
 #menu[data-kind=finale] #menubox{padding:6px 18px 16px;pointer-events:auto;margin:0;width:min(760px,100%)}#menu[data-kind=finale] .btns{grid-template-columns:1.6fr 1fr 1fr;margin-top:6px}#menu[data-kind=finale] .btns .main{grid-column:auto}#menu[data-kind=finale] .btns .main b{font-size:18px}#menu[data-kind=finale] h1 canvas{height:clamp(40px,6vw,56px)}
